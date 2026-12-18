@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STARCOMP INDONESIA - Laporan Performa Teknisi & Kinerja Tahunan (Cabang Rajawali)</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            starcomp: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+              dark: '#0f172a',
+              card: '#1e293b'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- QRCode.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  
+  <link rel="stylesheet" href="/static/css/style.css?v=20261013_v2">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col selection:bg-blue-500 selection:text-white">
+
+  <!-- ================= FLOATING EXECUTIVE PRESENTATION BAR (FULLSCREEN MODE) ================= -->
+  <div id="presentationBar" class="fixed top-0 left-0 right-0 z-50 bg-slate-950/95 backdrop-blur-md border-b border-slate-800/80 px-4 sm:px-8 py-2.5 text-white hidden flex-col md:flex-row items-center justify-between gap-3 shadow-2xl transition-all duration-300">
+    <div class="flex items-center space-x-3 w-full md:w-auto justify-between md:justify-start">
+      <div class="flex items-center space-x-3">
+        <img src="/static/images/starcomp_logo_dark.png" alt="Starcomp Logo" class="h-8 w-auto object-contain">
+        <div class="border-l border-slate-800 pl-3">
+          <div class="text-xs font-extrabold tracking-tight text-white flex items-center space-x-1.5">
+            <span>STARCOMP INDONESIA</span>
+            <span class="px-1.5 py-0.2 bg-blue-500/20 text-blue-400 border border-blue-400/30 rounded text-[10px] font-mono">EXECUTIVE</span>
+          </div>
+          <div class="text-[10px] text-slate-400">Mode Presentasi Layar Penuh • Cabang Rajawali</div>
+        </div>
+      </div>
+      <span class="md:hidden text-[10px] font-mono text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-800/50">Layar Penuh</span>
+    </div>
+
+    <!-- Quick Tab Switcher & Year Selector in Presentation Bar -->
+    <div class="flex items-center space-x-2 sm:space-x-3 overflow-x-auto max-w-full no-scrollbar">
+      <!-- Tabs Switcher -->
+      <div class="flex items-center bg-slate-900 p-1 rounded-xl border border-slate-800 text-xs">
+        <button onclick="switchTab('tab-kpi')" id="pres-tab-kpi" class="pres-tab-btn px-3 py-1.5 rounded-lg font-bold transition-all text-blue-400 bg-blue-500/20 border border-blue-400/30 flex items-center space-x-1.5">
+          <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+          <span>Ringkasan & Nota</span>
+        </button>
+        <button onclick="switchTab('tab-omset')" id="pres-tab-omset" class="pres-tab-btn px-3 py-1.5 rounded-lg font-semibold transition-all text-slate-400 hover:text-white flex items-center space-x-1.5">
+          <i data-lucide="trending-up" class="w-3.5 h-3.5"></i>
+          <span>Omset Multi-Tahun</span>
+        </button>
+        <button onclick="switchTab('tab-project')" id="pres-tab-project" class="pres-tab-btn px-3 py-1.5 rounded-lg font-semibold transition-all text-slate-400 hover:text-white flex items-center space-x-1.5">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i>
+          <span>PROJECT</span>
+        </button>
+      </div>
+
+      <!-- Year Selector in Presentation Mode -->
+      <div class="flex items-center bg-slate-900 px-2.5 py-1 rounded-xl border border-slate-800">
+        <span class="text-[11px] font-semibold text-slate-400 mr-2">Tahun:</span>
+        <select id="presSelectYear" onchange="changeYear(this.value)" class="bg-slate-800 border border-slate-700 text-amber-300 font-bold text-xs rounded-lg px-2 py-1 focus:outline-none focus:ring-2 focus:ring-amber-400 cursor-pointer">
+          <option value="2026">2026</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+          <option value="2023">2023</option>
+          <option value="2022">2022</option>
+          <option value="2021">2021</option>
+        </select>
+      </div>
+
+      <!-- QR Quick Button in Presentation Mode -->
+      <button onclick="openQrModal()" title="Tampilkan QR Code untuk Audiens" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-blue-400 hover:text-blue-300 border border-slate-700 transition-all">
+        <i data-lucide="qr-code" class="w-4 h-4"></i>
+      </button>
+    </div>
+
+    <!-- Presentation Controls & Exit Button -->
+    <div class="flex items-center space-x-2.5">
+      <div class="hidden xl:flex items-center space-x-2 text-[11px] text-slate-400 bg-slate-900/80 px-2.5 py-1.5 rounded-xl border border-slate-800 font-mono">
+        <span class="bg-slate-800 px-1.5 py-0.5 rounded text-slate-300">⬅️ / ➡️</span>
+        <span>Ganti Tab</span>
+        <span class="text-slate-600">•</span>
+        <span class="bg-slate-800 px-1.5 py-0.5 rounded text-slate-300">ESC</span>
+        <span>Keluar</span>
+      </div>
+
+      <button onclick="exitPresentationMode()" class="px-3.5 py-1.5 rounded-xl bg-rose-600/20 hover:bg-rose-600 border border-rose-500/40 hover:border-rose-500 text-rose-300 hover:text-white text-xs font-bold transition-all flex items-center space-x-1.5 shadow-sm">
+        <i data-lucide="minimize-2" class="w-3.5 h-3.5"></i>
+        <span>Keluar Presentasi (ESC)</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ================= TOPBAR & NAVIGATION ================= -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        
+        <!-- Brand / Logo -->
+        <div class="flex items-center space-x-3">
+          <a href="/" class="flex items-center group py-1">
+            <img src="/static/images/starcomp_logo.png" alt="Starcomp Indonesia" class="h-9 sm:h-11 w-auto object-contain">
+          </a>
+        </div>
+
+        <!-- Year Selector & Controls -->
+        <div class="flex items-center space-x-2 sm:space-x-3">
+          <!-- Year Selector -->
+          <div class="flex items-center bg-slate-100 px-2 py-1 rounded-xl border border-slate-200">
+            <span class="text-xs font-semibold text-slate-500 mr-2 hidden sm:inline">Tahun:</span>
+            <select id="selectYear" onchange="changeYear(this.value)" class="bg-white border border-slate-300 text-blue-700 font-bold text-xs rounded-lg px-2.5 py-1 focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer shadow-sm">
+              <option value="2026" selected>2026</option>
+              <option value="2025">2025</option>
+              <option value="2024">2024</option>
+              <option value="2023">2023</option>
+              <option value="2022">2022</option>
+              <option value="2021">2021</option>
+            </select>
+          </div>
+
+          <!-- Edit Mode Toggle -->
+          <button id="btnToggleEdit" onclick="toggleEditMode()" class="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl border border-slate-200 text-xs font-semibold bg-white text-slate-700 hover:bg-slate-50 transition-all shadow-sm">
+            <i data-lucide="edit-3" class="w-3.5 h-3.5 text-amber-500"></i>
+            <span id="labelEditMode">Mode Edit: OFF</span>
+          </button>
+
+          <!-- Presentation Mode -->
+          <button onclick="togglePresentationMode()" class="flex items-center space-x-1.5 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-slate-900 to-indigo-950 text-white text-xs font-semibold hover:from-slate-800 hover:to-indigo-900 transition-all shadow-sm shadow-slate-900/20">
+            <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-blue-400"></i>
+            <span class="hidden sm:inline">Mode Presentasi</span>
+          </button>
+
+          <!-- QR Code Device Access -->
+          <button onclick="openQrModal()" title="Buka di HP / Perangkat Lain via QR Code" class="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl border border-blue-200 text-xs font-semibold bg-blue-50/70 text-blue-700 hover:bg-blue-100 transition-all shadow-sm">
+            <i data-lucide="qr-code" class="w-3.5 h-3.5 text-blue-600"></i>
+            <span class="hidden md:inline">Akses HP / QR</span>
+          </button>
+
+          <!-- Backend & Database Action Group (HANYA MUNCUL DI MODE EDIT) -->
+          <div class="btn-edit-only hidden flex items-center space-x-1.5 border-l border-slate-200 pl-2">
+            <!-- Google Sheets Online Sync -->
+            <button onclick="openGoogleSheetsModal()" title="Sinkronisasi dengan Google Sheets Online" class="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl border border-emerald-300 text-xs font-bold bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition-all shadow-xs">
+              <i data-lucide="sheet" class="w-3.5 h-3.5 text-emerald-600"></i>
+              <span class="hidden md:inline">Google Sheets</span>
+            </button>
+
+            <!-- Excel Dropdown / Action Buttons -->
+            <div class="flex items-center space-x-1">
+              <button onclick="openImportModal()" title="Import File Excel" class="p-2 rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 transition-all shadow-xs">
+                <i data-lucide="file-up" class="w-4 h-4 text-emerald-600"></i>
+              </button>
+              <a href="/api/export-excel" title="Download Laporan Excel" class="p-2 rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 transition-all shadow-xs flex items-center">
+                <i data-lucide="file-down" class="w-4 h-4 text-blue-600"></i>
+              </a>
+              <button onclick="confirmResetData()" title="Reset Data ke Default" class="p-2 rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-rose-50 hover:text-rose-600 transition-all shadow-xs">
+                <i data-lucide="rotate-ccw" class="w-4 h-4 text-slate-400 hover:text-rose-500"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="flex space-x-1 sm:space-x-3 overflow-x-auto py-2.5 border-t border-slate-100 no-scrollbar">
+        <button onclick="switchTab('tab-kpi')" id="nav-tab-kpi" class="tab-btn active flex items-center space-x-2 px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-blue-50 text-blue-700">
+          <i data-lucide="file-text" class="w-4 h-4"></i>
+          <span>Ringkasan & Nota</span>
+        </button>
+        <button onclick="switchTab('tab-omset')" id="nav-tab-omset" class="tab-btn flex items-center space-x-2 px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all text-slate-600 hover:text-slate-900 hover:bg-slate-100">
+          <i data-lucide="trending-up" class="w-4 h-4"></i>
+          <span>Omset & Komparasi Multi-Tahun (2021–2026)</span>
+        </button>
+        <button onclick="switchTab('tab-project')" id="nav-tab-project" class="tab-btn flex items-center space-x-2 px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all text-slate-600 hover:text-slate-900 hover:bg-slate-100">
+          <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i>
+          <span>PROJECT</span>
+          <span class="px-1.5 py-0.2 text-[10px] bg-emerald-100 text-emerald-700 rounded-full font-bold">Baru</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner Edit Mode Active Indicator (Hidden by default) -->
+  <div id="editModeBanner" class="hidden bg-amber-500 text-white text-xs py-2 px-4 shadow-inner">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div class="flex items-center space-x-2 font-medium">
+        <i data-lucide="alert-circle" class="w-4 h-4 animate-bounce"></i>
+        <span><strong>Mode Edit Aktif!</strong> Anda dapat mengubah data bulanan, teknisi, dan project divisi baru langsung melalui tombol edit.</span>
+      </div>
+      <div class="flex items-center space-x-2">
+        <button onclick="saveAllChangesToServer()" class="px-3 py-1 bg-white text-amber-700 rounded-md font-bold hover:bg-amber-50 shadow-sm">
+          Simpan Permanen
+        </button>
+        <button onclick="toggleEditMode()" class="px-2 py-1 bg-amber-600 hover:bg-amber-700 rounded-md font-semibold">
+          Tutup Edit
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MAIN CONTENT CONTAINER ================= -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-8">
+
+    <!-- ================= TAB 1: RINGKASAN & NOTA ================= -->
+    <section id="tab-kpi" class="space-y-6">
+      <!-- Header Banner Summary -->
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 rounded-2xl p-6 text-white shadow-xl">
+        <div class="space-y-1">
+          <div class="flex items-center space-x-2">
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/30 text-blue-300 border border-blue-400/30">Laporan Resmi</span>
+            <span id="labelCurrentYearBanner" class="text-xs font-semibold text-slate-300">Tahun Buku 2026</span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Kinerja Nota & Omset Servis</h1>
+          <p class="text-sm text-slate-300">Ringkasan transaksi servis teknisi STARCOMP RAJAWALI, rasio penyelesaian, dan tingkat cancel.</p>
+        </div>
+        <div class="mt-4 sm:mt-0 flex items-center space-x-4 bg-white/10 backdrop-blur-md px-4 py-3 rounded-xl border border-white/10">
+          <div class="text-right">
+            <div class="text-xs text-slate-300">Total Omset Servis</div>
+            <div id="statTotalOmsetBanner" class="text-xl sm:text-2xl font-black text-amber-400">Rp 0</div>
+          </div>
+          <div class="w-10 h-10 rounded-lg bg-amber-400/20 flex items-center justify-center text-amber-300">
+            <i data-lucide="wallet" class="w-5 h-5"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Core Metric Cards (Nota Masuk, Nota Keluar, Nota Cancel, Omset) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        
+        <!-- Card 1: Nota Masuk -->
+        <div class="glass-card rounded-2xl p-5 border border-slate-200 relative overflow-hidden group hover:border-blue-400">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Nota Masuk</span>
+            <div class="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
+              <i data-lucide="inbox" class="w-4 h-4"></i>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span id="statNotaMasuk" class="text-3xl font-extrabold text-slate-900 tracking-tight">0</span>
+            <span class="text-xs text-slate-500 font-medium ml-1">unit</span>
+          </div>
+          <div class="mt-3 flex items-center text-xs text-slate-500 space-x-1">
+            <i data-lucide="calendar" class="w-3.5 h-3.5 text-slate-400"></i>
+            <span id="statNotaMasukSub">Akumulasi 12 Bulan</span>
+          </div>
+          <div class="absolute bottom-0 left-0 right-0 h-1 bg-blue-500"></div>
+        </div>
+
+        <!-- Card 2: Nota Selesai / Keluar -->
+        <div class="glass-card rounded-2xl p-5 border border-slate-200 relative overflow-hidden group hover:border-emerald-400">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Nota Selesai (Keluar)</span>
+            <div class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
+              <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+            </div>
+          </div>
+          <div class="mt-3 flex items-baseline space-x-2">
+            <span id="statNotaKeluar" class="text-3xl font-extrabold text-emerald-600 tracking-tight">0</span>
+            <span class="text-xs text-slate-500 font-medium">unit</span>
+          </div>
+          <div class="mt-3 flex items-center justify-between text-xs">
+            <span class="text-slate-500">Completion Rate:</span>
+            <span id="statCompletionRate" class="font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md">0%</span>
+          </div>
+          <div class="absolute bottom-0 left-0 right-0 h-1 bg-emerald-500"></div>
+        </div>
+
+        <!-- Card 3: Nota Cancel -->
+        <div class="glass-card rounded-2xl p-5 border border-slate-200 relative overflow-hidden group hover:border-rose-400">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Nota Cancel</span>
+            <div class="w-9 h-9 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center">
+              <i data-lucide="x-circle" class="w-4 h-4"></i>
+            </div>
+          </div>
+          <div class="mt-3 flex items-baseline space-x-2">
+            <span id="statNotaCancel" class="text-3xl font-extrabold text-rose-600 tracking-tight">0</span>
+            <span class="text-xs text-slate-500 font-medium">unit</span>
+          </div>
+          <div class="mt-3 flex items-center justify-between text-xs">
+            <span class="text-slate-500">Cancel Rate:</span>
+            <span id="statCancelRate" class="font-bold text-rose-700 bg-rose-50 px-2 py-0.5 rounded-md">0%</span>
+          </div>
+          <div class="absolute bottom-0 left-0 right-0 h-1 bg-rose-500"></div>
+        </div>
+
+        <!-- Card 4: Total Omset -->
+        <div class="glass-card rounded-2xl p-5 border border-slate-200 relative overflow-hidden group hover:border-amber-400">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Total Omset Servis</span>
+            <div class="w-9 h-9 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center">
+              <i data-lucide="badge-dollar-sign" class="w-4 h-4"></i>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span id="statTotalOmsetCard" class="text-2xl font-extrabold text-slate-900 tracking-tight">Rp 0</span>
+          </div>
+          <div class="mt-3 flex items-center justify-between text-xs">
+            <span class="text-slate-500">Rata-rata/Bulan:</span>
+            <span id="statAvgOmset" class="font-bold text-slate-800">Rp 0</span>
+          </div>
+          <div class="absolute bottom-0 left-0 right-0 h-1 bg-amber-500"></div>
+        </div>
+
+      </div>
+
+      <!-- Completion Visual & Monthly Ticket Breakdown -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        
+        <!-- Doughnut Ratio Chart -->
+        <div class="glass-card rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-bold text-slate-900">Rasio Nota Masuk vs Selesai vs Cancel</h3>
+              <i data-lucide="pie-chart" class="w-4 h-4 text-slate-400"></i>
+            </div>
+            <p class="text-xs text-slate-500 mt-1">Perbandingan proporsi hasil servis sepanjang tahun</p>
+          </div>
+
+          <div class="relative my-4 flex items-center justify-center h-52">
+            <canvas id="chartTicketRatio"></canvas>
+            <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+              <span id="chartCenterRate" class="text-2xl font-extrabold text-slate-900">0%</span>
+              <span class="text-[10px] text-slate-500 uppercase tracking-wider font-semibold">Tingkat Sukses</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2 pt-3 border-t border-slate-100 text-center text-xs">
+            <div>
+              <div class="text-[11px] text-slate-400 font-medium">Selesai</div>
+              <div id="ratioValSelesai" class="font-bold text-emerald-600">0</div>
+            </div>
+            <div>
+              <div class="text-[11px] text-slate-400 font-medium">Cancel</div>
+              <div id="ratioValCancel" class="font-bold text-rose-600">0</div>
+            </div>
+            <div>
+              <div class="text-[11px] text-slate-400 font-medium">Masuk</div>
+              <div id="ratioValMasuk" class="font-bold text-blue-600">0</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Monthly Ticket Distribution Chart -->
+        <div class="lg:col-span-2 glass-card rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+          
+          <!-- Header & Interactive Controls Bar -->
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-3 border-b border-slate-100">
+            <div>
+              <div class="flex items-center space-x-2">
+                <span class="p-1.5 rounded-lg bg-emerald-50 text-emerald-600">
+                  <i data-lucide="bar-chart" class="w-4 h-4"></i>
+                </span>
+                <h3 class="text-sm font-bold text-slate-900">Distribusi Nota Bulanan</h3>
+              </div>
+              <p class="text-xs text-slate-500 mt-0.5">Volume penanganan tiket teknisi per bulan pada tahun aktif</p>
+            </div>
+
+            <!-- Controls Toolbar -->
+            <div class="flex flex-wrap items-center gap-2">
+              <!-- Filter Metrik -->
+              <div class="flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200 text-xs">
+                <button onclick="setDistMetric('all')" id="btnDistMetricAll" class="px-2.5 py-1 font-bold rounded-lg transition-all bg-white text-emerald-700 shadow-sm">
+                  Semua Nota
+                </button>
+                <button onclick="setDistMetric('selesai')" id="btnDistMetricSelesai" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                  Selesai
+                </button>
+                <button onclick="setDistMetric('masuk')" id="btnDistMetricMasuk" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                  Masuk
+                </button>
+                <button onclick="setDistMetric('cancel')" id="btnDistMetricCancel" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                  Cancel
+                </button>
+              </div>
+
+              <!-- Tipe Grafik: Bar vs Garis Area -->
+              <div class="flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200 text-xs">
+                <button onclick="setDistChartType('bar')" id="btnDistTypeBar" class="px-2.5 py-1 font-bold rounded-lg transition-all bg-white text-blue-700 shadow-sm flex items-center space-x-1">
+                  <i data-lucide="bar-chart-2" class="w-3.5 h-3.5"></i>
+                  <span>Bar</span>
+                </button>
+                <button onclick="setDistChartType('line')" id="btnDistTypeLine" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900 flex items-center space-x-1">
+                  <i data-lucide="activity" class="w-3.5 h-3.5"></i>
+                  <span>Garis Area</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic Legend Bar -->
+          <div id="distChartLegend" class="flex items-center space-x-3 text-xs pt-3">
+            <span id="legendDistMasuk" class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-blue-500"></span><span class="font-medium text-slate-700">Masuk</span></span>
+            <span id="legendDistSelesai" class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-emerald-500"></span><span class="font-medium text-slate-700">Selesai</span></span>
+            <span id="legendDistCancel" class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-rose-500"></span><span class="font-medium text-slate-700">Cancel</span></span>
+          </div>
+
+          <div class="mt-3 h-64">
+            <canvas id="chartMonthlyTickets"></canvas>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Card: Grafik Garis Tren Omset Bulanan & Kontrol Interaktif -->
+      <div class="glass-card rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+        
+        <!-- Header & Action -->
+        <div class="p-5 border-b border-slate-200 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 bg-white">
+          <div>
+            <div class="flex items-center space-x-2">
+              <span class="p-1.5 rounded-lg bg-blue-50 text-blue-600">
+                <i data-lucide="trending-up" class="w-4 h-4"></i>
+              </span>
+              <h3 class="text-sm sm:text-base font-bold text-slate-900">
+                Grafik Tren Omset Pendapatan Servis - Tahun <span id="labelTableYear">2026</span>
+              </h3>
+            </div>
+            <p class="text-xs text-slate-500 mt-1">Visualisasi kurva omset bulanan dan akumulasi performa tahun berjalan</p>
+          </div>
+
+          <!-- Controls Toolbar & Action Button -->
+          <div class="flex flex-wrap items-center gap-2.5">
+            <!-- Mode Toggle: Bulanan vs Kumulatif YTD -->
+            <div class="flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200 text-xs">
+              <button onclick="setSingleRevenueMode('monthly')" id="btnSingleRevModeMonthly" class="px-2.5 py-1 font-bold rounded-lg transition-all bg-white text-blue-700 shadow-sm">
+                Bulanan
+              </button>
+              <button onclick="setSingleRevenueMode('cumulative')" id="btnSingleRevModeCumulative" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                Kumulatif YTD
+              </button>
+            </div>
+
+            <!-- Chart Type Toggle: Garis Area vs Bar -->
+            <div class="flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200 text-xs">
+              <button onclick="setSingleRevenueChartType('line')" id="btnSingleRevTypeLine" class="px-2.5 py-1 font-bold rounded-lg transition-all bg-white text-blue-700 shadow-sm flex items-center space-x-1">
+                <i data-lucide="activity" class="w-3.5 h-3.5"></i>
+                <span>Garis Area</span>
+              </button>
+              <button onclick="setSingleRevenueChartType('bar')" id="btnSingleRevTypeBar" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900 flex items-center space-x-1">
+                <i data-lucide="bar-chart-2" class="w-3.5 h-3.5"></i>
+                <span>Bar</span>
+              </button>
+            </div>
+
+            <span id="badgeChartYear" class="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-100 text-blue-700">Tahun 2026</span>
+
+            <button onclick="openEditMonthlyModal()" class="btn-edit-only hidden px-3 py-1.5 bg-blue-600 text-white rounded-lg text-xs font-semibold hover:bg-blue-700 transition-all flex items-center space-x-1 shadow-sm">
+              <i data-lucide="edit-2" class="w-3.5 h-3.5"></i>
+              <span>Edit Data Bulanan</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Line/Bar Chart Container with Dark Slate / Indigo Gradient & Mini-Stats -->
+        <div class="p-5 bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white">
+          
+          <!-- Mini-Stats Row -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-5">
+            <div class="bg-white/5 border border-white/10 rounded-xl p-3.5 flex items-center space-x-3 backdrop-blur-sm">
+              <div class="p-2.5 rounded-lg bg-blue-500/20 text-blue-300">
+                <i data-lucide="wallet" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Total Omset Tahun Terpilih</p>
+                <p id="chartYearTotalOmset" class="text-base sm:text-lg font-extrabold text-white">Rp 0</p>
+              </div>
+            </div>
+
+            <div class="bg-white/5 border border-white/10 rounded-xl p-3.5 flex items-center space-x-3 backdrop-blur-sm">
+              <div class="p-2.5 rounded-lg bg-emerald-500/20 text-emerald-300">
+                <i data-lucide="calculator" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Rata-rata Omset per Bulan</p>
+                <p id="chartYearAvgOmset" class="text-base sm:text-lg font-extrabold text-emerald-300">Rp 0</p>
+              </div>
+            </div>
+
+            <div class="bg-white/5 border border-white/10 rounded-xl p-3.5 flex items-center space-x-3 backdrop-blur-sm">
+              <div class="p-2.5 rounded-lg bg-amber-500/20 text-amber-300">
+                <i data-lucide="award" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Puncak Omset Tertinggi</p>
+                <p id="chartYearPeakOmset" class="text-base sm:text-lg font-extrabold text-amber-300">-</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Canvas Container -->
+          <div class="h-64 sm:h-72 w-full relative">
+            <canvas id="chartMonthlyRevenueLine"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 2: OMSET & KOMPARASI 3 TAHUN ================= -->
+    <section id="tab-omset" class="hidden space-y-6">
+      
+      <!-- Growth Highlight Cards (YoY vs 1 & 2 Years Ago) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="bg-gradient-to-br from-blue-700 to-indigo-800 rounded-2xl p-5 text-white shadow-lg">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-200">Pertumbuhan Omset (YoY)</span>
+            <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-white/20 text-white">vs 2025</span>
+          </div>
+          <div class="mt-3 flex items-baseline space-x-2">
+            <span id="statGrowthOmsetLastYear" class="text-3xl font-extrabold tracking-tight">+0%</span>
+            <i data-lucide="trending-up" class="w-5 h-5 text-emerald-300"></i>
+          </div>
+          <p class="text-xs text-blue-200 mt-2">Kenaikan pendapatan servis dibanding 1 tahun lalu.</p>
+        </div>
+
+        <div class="bg-gradient-to-br from-indigo-800 to-purple-900 rounded-2xl p-5 text-white shadow-lg flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-200">Pertumbuhan Omset (Multi-Tahun)</span>
+            <div class="relative">
+              <select id="selectGrowthOmsetPeriod" onchange="changeOmsetGrowthPeriod(this.value)" class="bg-indigo-900/90 hover:bg-indigo-800/90 border border-indigo-600/80 text-amber-300 text-[11px] font-bold rounded-lg px-2.5 py-1 focus:outline-none focus:ring-2 focus:ring-amber-400 cursor-pointer transition shadow-sm">
+                <option value="1" class="bg-slate-900 text-slate-200">1 Tahun (vs 2025)</option>
+                <option value="2" selected class="bg-slate-900 text-slate-200">2 Tahun (vs 2024)</option>
+                <option value="3" class="bg-slate-900 text-slate-200">3 Tahun (vs 2023)</option>
+                <option value="4" class="bg-slate-900 text-slate-200">4 Tahun (vs 2022)</option>
+                <option value="5" class="bg-slate-900 text-slate-200">5 Tahun (vs 2021)</option>
+              </select>
+            </div>
+          </div>
+          <div class="mt-3 flex items-baseline justify-between flex-wrap gap-2">
+            <div class="flex items-baseline space-x-2">
+              <span id="statGrowthOmsetTwoYears" class="text-3xl font-extrabold tracking-tight text-amber-300">+66.9%</span>
+              <i data-lucide="rocket" class="w-5 h-5 text-amber-300"></i>
+            </div>
+            <span id="statGrowthOmsetDiff" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/30">
+              +Rp 339,9 Jt
+            </span>
+          </div>
+          <p id="statGrowthOmsetSubtext" class="text-xs text-indigo-200 mt-2">
+            Lonjakan performa finansial +Rp 339,9 Jt dibanding 2 tahun lalu (2024).
+          </p>
+        </div>
+
+        <div class="bg-gradient-to-br from-slate-900 to-slate-800 rounded-2xl p-5 text-white shadow-lg flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-300">Kenaikan Volume Nota Selesai</span>
+            <div class="relative">
+              <select id="selectGrowthNotaPeriod" onchange="changeNotaGrowthPeriod(this.value)" class="bg-slate-800/90 hover:bg-slate-700/90 border border-slate-600/80 text-emerald-300 text-[11px] font-bold rounded-lg px-2.5 py-1 focus:outline-none focus:ring-2 focus:ring-emerald-400 cursor-pointer transition shadow-sm">
+                <option value="1" class="bg-slate-900 text-slate-200">1 Tahun (vs 2025)</option>
+                <option value="2" class="bg-slate-900 text-slate-200">2 Tahun (vs 2024)</option>
+                <option value="3" selected class="bg-slate-900 text-slate-200">3 Tahun (vs 2023)</option>
+                <option value="4" class="bg-slate-900 text-slate-200">4 Tahun (vs 2022)</option>
+                <option value="5" class="bg-slate-900 text-slate-200">5 Tahun (vs 2021)</option>
+              </select>
+            </div>
+          </div>
+          <div class="mt-3 flex items-baseline justify-between flex-wrap gap-2">
+            <div class="flex items-baseline space-x-2">
+              <span id="statGrowthNotaMulti" class="text-3xl font-extrabold tracking-tight text-emerald-400">+54.9%</span>
+              <i data-lucide="check-check" class="w-5 h-5 text-emerald-400"></i>
+            </div>
+            <span id="statGrowthNotaDiff" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+              +711 nota
+            </span>
+          </div>
+          <p id="statGrowthNotaSubtext" class="text-xs text-slate-300 mt-2">
+            Akumulasi lonjakan +711 nota selesai dalam rentang 3 tahun buku (2024–2026).
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive Multi-Year Comparative Revenue Chart -->
+      <div class="glass-card rounded-2xl p-6 border border-slate-200 shadow-sm">
+        
+        <!-- Header & Interactive Controls Bar -->
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 mb-5 pb-4 border-b border-slate-100">
+          <div>
+            <div class="flex items-center space-x-2">
+              <span class="p-1.5 rounded-lg bg-blue-50 text-blue-600">
+                <i data-lucide="line-chart" class="w-4 h-4"></i>
+              </span>
+              <h3 class="text-base font-bold text-slate-900">Grafik Komparasi Omset Multi-Tahun</h3>
+            </div>
+            <p class="text-xs text-slate-500 mt-0.5">Analisis tren pertumbuhan omset jasa servis komputer & laptop antar tahun buku</p>
+          </div>
+
+          <!-- Controls Toolbar -->
+          <div class="flex flex-wrap items-center gap-2">
+            <!-- Mode Toggle: Bulanan vs Kumulatif YTD -->
+            <div class="flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200 text-xs">
+              <button onclick="setRevenueMode('monthly')" id="btnRevModeMonthly" class="px-2.5 py-1 font-bold rounded-lg transition-all bg-white text-blue-700 shadow-sm">
+                Bulanan
+              </button>
+              <button onclick="setRevenueMode('cumulative')" id="btnRevModeCumulative" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                Kumulatif YTD
+              </button>
+            </div>
+
+            <!-- Chart Type: Garis vs Bar -->
+            <div class="flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200 text-xs">
+              <button onclick="setRevenueChartType('line')" id="btnRevTypeLine" class="px-2.5 py-1 font-bold rounded-lg transition-all bg-white text-blue-700 shadow-sm flex items-center space-x-1">
+                <i data-lucide="activity" class="w-3.5 h-3.5"></i>
+                <span>Garis Area</span>
+              </button>
+              <button onclick="setRevenueChartType('bar')" id="btnRevTypeBar" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900 flex items-center space-x-1">
+                <i data-lucide="bar-chart-2" class="w-3.5 h-3.5"></i>
+                <span>Bar</span>
+              </button>
+            </div>
+
+            <!-- Year Preset: Semua vs 3 Tahun -->
+            <div class="flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200 text-xs">
+              <button onclick="setRevenueYearPreset('all')" id="btnRevPresetAll" class="px-2.5 py-1 font-bold rounded-lg transition-all bg-white text-blue-700 shadow-sm">
+                2021–2026
+              </button>
+              <button onclick="setRevenueYearPreset('3yr')" id="btnRevPreset3yr" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                3 Th Terakhir
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Legend Bar -->
+        <div id="revenueChartLegend" class="flex flex-wrap items-center gap-2 sm:gap-3 text-xs mb-4 pb-2 border-b border-slate-100">
+          <span class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-blue-600"></span><span class="font-bold text-slate-800">2026</span></span>
+          <span class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-amber-500"></span><span class="font-bold text-slate-800">2025</span></span>
+          <span class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-emerald-500"></span><span class="font-bold text-slate-800">2024</span></span>
+          <span class="flex items-center space-x-1.5 legend-rev-extra"><span class="w-3 h-3 rounded-full bg-purple-500"></span><span class="font-bold text-slate-800">2023</span></span>
+          <span class="flex items-center space-x-1.5 legend-rev-extra"><span class="w-3 h-3 rounded-full bg-pink-500"></span><span class="font-bold text-slate-800">2022</span></span>
+          <span class="flex items-center space-x-1.5 legend-rev-extra"><span class="w-3 h-3 rounded-full bg-slate-500"></span><span class="font-bold text-slate-800">2021</span></span>
+        </div>
+
+        <!-- Canvas Container -->
+        <div class="h-80 w-full relative">
+          <canvas id="chartRevenueMultiYear"></canvas>
+        </div>
+      </div>
+
+      <!-- Interactive Ticket Volume & Productivity Multi-Year Chart -->
+      <div class="glass-card rounded-2xl p-6 border border-slate-200 shadow-sm">
+        
+        <!-- Header & Interactive Controls Bar -->
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 mb-5 pb-4 border-b border-slate-100">
+          <div>
+            <div class="flex items-center space-x-2">
+              <span class="p-1.5 rounded-lg bg-emerald-50 text-emerald-600">
+                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+              </span>
+              <h3 class="text-base font-bold text-slate-900">Grafik Analisis & Komparasi Tiket Servis</h3>
+            </div>
+            <p class="text-xs text-slate-500 mt-0.5">Evaluasi produktivitas tiket masuk, tiket selesai, cancel, dan tingkat keberhasilan</p>
+          </div>
+
+          <!-- Controls Toolbar -->
+          <div class="flex flex-wrap items-center gap-2">
+            <!-- Metric Pills -->
+            <div class="flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200 text-xs">
+              <button onclick="setTicketMetric('selesai')" id="btnTktMetricSelesai" class="px-2.5 py-1 font-bold rounded-lg transition-all bg-white text-emerald-700 shadow-sm">
+                Nota Selesai
+              </button>
+              <button onclick="setTicketMetric('masuk')" id="btnTktMetricMasuk" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                Nota Masuk
+              </button>
+              <button onclick="setTicketMetric('cancel')" id="btnTktMetricCancel" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                Cancel
+              </button>
+              <button onclick="setTicketMetric('rate')" id="btnTktMetricRate" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                Success Rate %
+              </button>
+            </div>
+
+            <!-- Chart Type: Garis Area vs Bar -->
+            <div class="flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200 text-xs">
+              <button onclick="setTicketChartType('line')" id="btnTktTypeLine" class="px-2.5 py-1 font-bold rounded-lg transition-all bg-white text-blue-700 shadow-sm flex items-center space-x-1">
+                <i data-lucide="activity" class="w-3.5 h-3.5"></i>
+                <span>Garis Area</span>
+              </button>
+              <button onclick="setTicketChartType('bar')" id="btnTktTypeBar" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900 flex items-center space-x-1">
+                <i data-lucide="bar-chart-2" class="w-3.5 h-3.5"></i>
+                <span>Bar</span>
+              </button>
+            </div>
+
+            <!-- Year Preset: Semua vs 3 Tahun vs Tahun Aktif -->
+            <div class="flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200 text-xs">
+              <button onclick="setTicketYearPreset('all')" id="btnTktPresetAll" class="px-2.5 py-1 font-bold rounded-lg transition-all bg-white text-blue-700 shadow-sm">
+                2021–2026
+              </button>
+              <button onclick="setTicketYearPreset('3yr')" id="btnTktPreset3yr" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                3 Th Terakhir
+              </button>
+              <button onclick="setTicketYearPreset('current')" id="btnTktPresetCurrent" class="px-2.5 py-1 font-semibold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                Tahun Aktif
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mini KPI Bar in Ticket Card -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5">
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+            <span class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider block">Total Tiket (<span class="ticket-kpi-year">2026</span>)</span>
+            <span id="ticketKpiTotal" class="text-base sm:text-lg font-black text-slate-900 mt-0.5 block">0</span>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+            <span class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider block">Rata-rata per Bulan</span>
+            <span id="ticketKpiAvg" class="text-base sm:text-lg font-black text-blue-600 mt-0.5 block">0</span>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+            <span class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider block">Puncak Tiket Tertinggi</span>
+            <span id="ticketKpiPeak" class="text-base sm:text-lg font-black text-amber-600 mt-0.5 block">-</span>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+            <span class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider block">Success Rate %</span>
+            <span id="ticketKpiRate" class="text-base sm:text-lg font-black text-emerald-600 mt-0.5 block">0%</span>
+          </div>
+        </div>
+
+        <!-- Legend Bar -->
+        <div id="ticketChartLegend" class="flex flex-wrap items-center gap-2 sm:gap-3 text-xs mb-4 pb-2 border-b border-slate-100">
+          <span class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-blue-600"></span><span class="font-bold text-slate-800">2026</span></span>
+          <span class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-amber-500"></span><span class="font-bold text-slate-800">2025</span></span>
+          <span class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-emerald-500"></span><span class="font-bold text-slate-800">2024</span></span>
+          <span class="flex items-center space-x-1.5 legend-tkt-extra"><span class="w-3 h-3 rounded-full bg-purple-500"></span><span class="font-bold text-slate-800">2023</span></span>
+          <span class="flex items-center space-x-1.5 legend-tkt-extra"><span class="w-3 h-3 rounded-full bg-pink-500"></span><span class="font-bold text-slate-800">2022</span></span>
+          <span class="flex items-center space-x-1.5 legend-tkt-extra"><span class="w-3 h-3 rounded-full bg-slate-500"></span><span class="font-bold text-slate-800">2021</span></span>
+        </div>
+
+        <!-- Canvas Container -->
+        <div class="h-80 w-full relative">
+          <canvas id="chartTicketsMultiYear"></canvas>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ================= TAB 3: DIVISI BARU CCTV & JARINGAN ================= -->
+    <section id="tab-project" class="hidden space-y-6">
+      
+      <!-- Executive Division Hero Banner with Presentation & Spreadsheet Controls -->
+      <div class="bg-gradient-to-r from-slate-950 via-slate-900 to-emerald-950 rounded-2xl p-6 sm:p-8 text-white shadow-xl relative overflow-hidden border border-slate-800">
+        <div class="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+          <div class="max-w-2xl space-y-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-full text-xs font-black bg-emerald-500/20 text-emerald-400 border border-emerald-400/30 flex items-center space-x-1.5">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+                <span>STARCOMP ENTERPRISE & B2B DIVISION</span>
+              </span>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-white">
+              Laporan Project
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-light">
+              Pusat pemantauan kinerja project: pencatatan nama project, total nilai project, serta omset jasa yang didapatkan.
+            </p>
+          </div>
+
+          <!-- Quick Actions & Spreadsheet Sync Toolbar -->
+          <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 flex-shrink-0 items-start lg:items-end">
+
+            <!-- Backend Spreadsheet & Excel Controls (HANYA MUNCUL DI MODE EDIT) -->
+            <div class="btn-edit-only hidden flex flex-wrap items-center gap-2 pt-2 border-t border-slate-700/60 lg:border-t-0">
+              <button onclick="openModal('modalGoogleSheets')" class="px-3 py-2 bg-slate-800/90 hover:bg-slate-700 text-emerald-300 border border-emerald-500/30 rounded-xl text-xs font-bold transition-all flex items-center space-x-1.5 shadow-sm">
+                <i data-lucide="sheet" class="w-3.5 h-3.5"></i>
+                <span>Google Sheets Sync</span>
+              </button>
+
+              <a href="/api/export-excel" class="px-3 py-2 bg-slate-800/80 hover:bg-slate-700 text-slate-200 border border-slate-700 rounded-xl text-xs font-semibold transition-all flex items-center space-x-1.5 shadow-sm">
+                <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                <span>Export Excel</span>
+              </a>
+
+              <button onclick="openModal('modalImportExcel')" class="px-3 py-2 bg-slate-800/80 hover:bg-slate-700 text-slate-200 border border-slate-700 rounded-xl text-xs font-semibold transition-all flex items-center space-x-1.5 shadow-sm">
+                <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+                <span>Update Excel</span>
+              </button>
+
+              <a href="/api/template-excel" class="px-3 py-2 bg-slate-800/60 hover:bg-slate-700 text-slate-400 hover:text-slate-200 border border-slate-700/60 rounded-xl text-xs font-semibold transition-all flex items-center space-x-1">
+                <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5"></i>
+                <span>Template</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ambient Background Glow -->
+        <div class="absolute -right-16 -bottom-16 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -left-16 -top-16 w-72 h-72 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+      </div>
+
+      <!-- ================= 4 MAIN KPI CARDS: DIVISI CCTV ================= -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        
+        <!-- Card 1: Jumlah Project CCTV -->
+        <div class="glass-card rounded-2xl p-5 border border-slate-200 hover:border-blue-400 transition-all hover:shadow-md relative overflow-hidden group">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">1. Jumlah Project CCTV</span>
+            <div class="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center transition-transform group-hover:scale-110">
+              <i data-lucide="folder-kanban" class="w-5 h-5"></i>
+            </div>
+          </div>
+          <div class="mt-3 flex items-baseline space-x-2">
+            <span id="statProjTotalProjects" class="text-3xl font-black text-slate-900 tracking-tight">0</span>
+            <span class="text-sm font-bold text-slate-500">Project</span>
+          </div>
+          <div class="mt-2 pt-2 border-t border-slate-100">
+            <p id="statProjTotalProjectsBreakdown" class="text-xs text-slate-500 font-medium">
+              Total project CCTV terdata
+            </p>
+            <div class="mt-1 flex items-center space-x-1.5 text-[11px] text-blue-700 font-semibold">
+              <i data-lucide="check-circle" class="w-3.5 h-3.5 text-blue-600"></i>
+              <span>Portofolio Project</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Total Nilai Project -->
+        <div class="glass-card rounded-2xl p-5 border border-slate-200 hover:border-emerald-400 transition-all hover:shadow-md relative overflow-hidden group">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">2. Total Nilai Project</span>
+            <div class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center transition-transform group-hover:scale-110">
+              <i data-lucide="briefcase" class="w-5 h-5"></i>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span id="statProjContractValue" class="text-2xl sm:text-3xl font-black text-emerald-700 tracking-tight">Rp 0</span>
+          </div>
+          <div class="mt-2 pt-2 border-t border-slate-100">
+            <p class="text-xs text-slate-500 font-medium">
+              Akumulasi nilai seluruh project CCTV
+            </p>
+            <div class="mt-1 flex items-center space-x-1.5 text-[11px] text-emerald-700 font-semibold">
+              <i data-lucide="trending-up" class="w-3.5 h-3.5 text-emerald-600"></i>
+              <span>Total Nilai Kontrak Project</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Omset Jasa yang Didapatkan -->
+        <div class="glass-card rounded-2xl p-5 border border-slate-200 hover:border-amber-400 transition-all hover:shadow-md relative overflow-hidden group">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">3. Omset Jasa Didapatkan</span>
+            <div class="w-9 h-9 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center transition-transform group-hover:scale-110">
+              <i data-lucide="wrench" class="w-5 h-5"></i>
+            </div>
+          </div>
+          <div class="mt-3">
+            <span id="statProjTechOmset" class="text-2xl sm:text-3xl font-black text-amber-700 tracking-tight">Rp 0</span>
+          </div>
+          <div class="mt-2 pt-2 border-t border-slate-100">
+            <p class="text-xs text-slate-500 font-medium">
+              Pendapatan murni jasa instalasi CCTV
+            </p>
+            <div class="mt-1 flex items-center space-x-1.5 text-[11px] text-amber-700 font-semibold">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-600"></i>
+              <span>Omset Jasa Teknisi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: % Kontribusi Omset Jasa -->
+        <div class="glass-card rounded-2xl p-5 border border-slate-200 hover:border-purple-400 transition-all hover:shadow-md relative overflow-hidden group">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">4. % Kontribusi Omset Jasa</span>
+            <div class="w-9 h-9 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center transition-transform group-hover:scale-110">
+              <i data-lucide="pie-chart" class="w-5 h-5"></i>
+            </div>
+          </div>
+          <div class="mt-3 flex items-baseline space-x-2">
+            <span id="statProjTechOmsetPct" class="text-3xl font-black text-purple-700 tracking-tight">0%</span>
+            <span class="text-xs font-semibold text-slate-500">dari omset teknisi toko</span>
+          </div>
+
+          <!-- Progress Bar Visual -->
+          <div class="w-full bg-slate-100 rounded-full h-2.5 mt-2.5 overflow-hidden border border-slate-200">
+            <div id="statProjTechOmsetBar" class="bg-gradient-to-r from-amber-500 via-emerald-500 to-purple-600 h-2.5 rounded-full transition-all duration-700" style="width: 0%;"></div>
+          </div>
+
+          <div class="mt-2 pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500 font-medium">
+            <span>Total Teknisi: <strong id="statProjTotalTechAnnual" class="text-slate-800">Rp 0</strong></span>
+            <span>Toko: <strong id="statProjStoreOmsetPct" class="text-purple-700">0%</strong></span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ================= CHARTS SECTION ================= -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        
+        <!-- Chart 1: Bar Chart Nilai Project vs Omset Jasa -->
+        <div class="lg:col-span-2 glass-card rounded-2xl p-6 border border-slate-200">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between pb-4 border-b border-slate-100 gap-2">
+            <div>
+              <div class="flex items-center space-x-2">
+                <span class="p-1.5 rounded-lg bg-emerald-50 text-emerald-600">
+                  <i data-lucide="bar-chart-2" class="w-4 h-4"></i>
+                </span>
+                <h3 class="text-sm font-bold text-slate-900">Perbandingan Nilai Project vs Omset Jasa</h3>
+              </div>
+              <p class="text-xs text-slate-500 mt-0.5">Komparasi nilai project vs omset jasa untuk 2 kategori (PC & Laptop serta CCTV & Jaringan) per bulan</p>
+            </div>
+
+            <!-- Controls & Legend -->
+            <div class="flex flex-wrap items-center gap-2.5">
+              <!-- Month Filter for Chart -->
+              <div class="relative">
+                <select id="selectChartComparisonMonth" onchange="onChartComparisonMonthChange(this.value)" class="text-xs font-semibold rounded-xl border border-slate-300 py-1.5 px-2.5 bg-white text-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500 cursor-pointer shadow-xs">
+                  <option value="all_months">Semua Bulan (Per Bulan)</option>
+                  <option value="total_accumulated">Akumulasi Total</option>
+                </select>
+              </div>
+
+              <!-- Legend Pills -->
+              <div class="hidden sm:flex items-center space-x-3 text-xs">
+                <span class="flex items-center space-x-1.5">
+                  <span class="w-3 h-3 rounded-full bg-emerald-600"></span>
+                  <span class="font-semibold text-slate-700">Total Nilai Project</span>
+                </span>
+                <span class="flex items-center space-x-1.5">
+                  <span class="w-3 h-3 rounded-full bg-amber-500"></span>
+                  <span class="font-semibold text-slate-700">Omset Jasa</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 h-64 sm:h-72 relative">
+            <canvas id="chartProjectCategories"></canvas>
+          </div>
+
+          <!-- Tabel Ringkasan Komparasi Per Bulan & Kategori -->
+          <div class="mt-4 pt-4 border-t border-slate-100">
+            <div class="flex items-center justify-between mb-2.5">
+              <span class="text-xs font-bold text-slate-800 flex items-center space-x-1.5">
+                <i data-lucide="table" class="w-3.5 h-3.5 text-emerald-600"></i>
+                <span>Matriks Perbandingan Nilai Project vs Omset Jasa (Per Bulan)</span>
+              </span>
+              <span class="text-[11px] text-slate-400 font-medium">Hanya 2 Pilihan: PC & LAPTOP vs CCTV & JARINGAN</span>
+            </div>
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full text-xs text-left">
+                <thead class="bg-slate-50 text-slate-700 font-bold uppercase text-[10px] tracking-wider border-b border-slate-200">
+                  <tr>
+                    <th class="py-2.5 px-3">Bulan</th>
+                    <th class="py-2.5 px-3">Kategori Project</th>
+                    <th class="py-2.5 px-3 text-center">Jml Project</th>
+                    <th class="py-2.5 px-3 text-right">Total Nilai Project</th>
+                    <th class="py-2.5 px-3 text-right">Omset Jasa</th>
+                    <th class="py-2.5 px-3 text-center">Rasio Jasa</th>
+                  </tr>
+                </thead>
+                <tbody id="tbodyComparisonMonthly" class="divide-y divide-slate-100 font-medium">
+                  <!-- Populated by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chart 2: Donut Chart Distribusi Finansial CCTV -->
+        <div class="glass-card rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+          <div class="pb-3 border-b border-slate-100">
+            <div class="flex items-center space-x-2">
+              <span class="p-1.5 rounded-lg bg-purple-50 text-purple-600">
+                <i data-lucide="pie-chart" class="w-4 h-4"></i>
+              </span>
+              <h3 class="text-sm font-bold text-slate-900">Distribusi Finansial CCTV</h3>
+            </div>
+            <p class="text-xs text-slate-500 mt-0.5">Proporsi omset jasa yang didapatkan dibanding total nilai project</p>
+          </div>
+
+          <div class="my-auto h-52 sm:h-56 relative flex items-center justify-center">
+            <canvas id="chartProjectDistribution"></canvas>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100 space-y-2">
+            <div class="grid grid-cols-2 gap-2 text-center text-xs">
+              <div class="p-2 rounded-xl bg-emerald-50 border border-emerald-100">
+                <span class="text-[10px] text-emerald-700 font-bold uppercase block">Total Nilai Project</span>
+                <strong id="badgeProjectVal" class="text-xs font-black text-emerald-900">Rp 0</strong>
+              </div>
+              <div class="p-2 rounded-xl bg-amber-50 border border-amber-100">
+                <span class="text-[10px] text-amber-700 font-bold uppercase block">Total Omset Jasa</span>
+                <strong id="badgeContinueVal" class="text-xs font-black text-amber-900">Rp 0</strong>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 text-center text-xs">
+              <div class="p-2 rounded-xl bg-blue-50/80 border border-blue-100">
+                <span class="text-[10px] text-blue-700 font-bold uppercase block">PC & LAPTOP</span>
+                <strong id="badgePcLaptopVal" class="text-xs font-black text-blue-900">Rp 0</strong>
+                <span id="badgePcLaptopOmset" class="text-[10px] text-blue-600 block mt-0.5 font-medium">Jasa: Rp 0</span>
+              </div>
+              <div class="p-2 rounded-xl bg-teal-50/80 border border-teal-100">
+                <span class="text-[10px] text-teal-700 font-bold uppercase block">CCTV & JARINGAN</span>
+                <strong id="badgeCctvVal" class="text-xs font-black text-teal-900">Rp 0</strong>
+                <span id="badgeCctvOmset" class="text-[10px] text-teal-600 block mt-0.5 font-medium">Jasa: Rp 0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ================= TABEL DATA PROJECT DIVISI CCTV ================= -->
+      <div class="glass-card rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+        <div class="p-5 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 bg-white">
+          <div>
+            <div class="flex items-center space-x-2">
+              <span class="p-1.5 rounded-lg bg-emerald-50 text-emerald-600">
+                <i data-lucide="video" class="w-4 h-4"></i>
+              </span>
+              <h3 class="text-sm sm:text-base font-bold text-slate-900">
+                Daftar Project
+              </h3>
+            </div>
+            <p class="text-xs text-slate-500 mt-1">Format khusus: Nama Project, Total Nilai Project, serta Omset Jasa yang Didapatkan</p>
+          </div>
+          
+          <div class="flex flex-wrap items-center gap-2.5">
+            <!-- Filter Bulan Dropdown -->
+            <div class="relative">
+              <select id="selectFilterMonth" onchange="onFilterMonthChange(this.value)" class="pl-2.5 pr-8 py-1.5 text-xs rounded-xl border border-slate-300 bg-white font-semibold text-slate-700 focus:ring-2 focus:ring-emerald-500 focus:outline-none cursor-pointer">
+                <option value="All">Semua Bulan</option>
+                <option value="Januari">Januari</option>
+                <option value="Februari">Februari</option>
+                <option value="Maret">Maret</option>
+                <option value="April">April</option>
+                <option value="Mei">Mei</option>
+                <option value="Juni">Juni</option>
+                <option value="Juli">Juli</option>
+                <option value="Agustus">Agustus</option>
+                <option value="September">September</option>
+                <option value="Oktober">Oktober</option>
+                <option value="November">November</option>
+                <option value="Desember">Desember</option>
+              </select>
+            </div>
+
+            <!-- Filter Kategori Project Dropdown (HANYA 2 PILIHAN) -->
+            <div class="relative">
+              <select id="selectFilterCategory" onchange="onFilterCategoryChange(this.value)" class="pl-2.5 pr-8 py-1.5 text-xs rounded-xl border border-slate-300 bg-white font-semibold text-slate-700 focus:ring-2 focus:ring-emerald-500 focus:outline-none cursor-pointer">
+                <option value="All">Semua Kategori (2 Pilihan)</option>
+                <option value="PC & LAPTOP">PC & LAPTOP</option>
+                <option value="CCTV & JARINGAN">CCTV & JARINGAN</option>
+              </select>
+            </div>
+
+            <!-- Search Input -->
+            <div class="relative">
+              <input type="text" id="inputSearchProject" oninput="onSearchProjectInput(this.value)" placeholder="Cari nama project..." class="pl-8 pr-3 py-1.5 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:outline-none w-44 sm:w-56">
+              <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-2.5"></i>
+            </div>
+
+            <button onclick="openAddProjectModal()" class="btn-edit-only hidden px-3.5 py-1.5 bg-emerald-600 text-white rounded-xl text-xs font-semibold hover:bg-emerald-700 transition-all flex items-center space-x-1.5 shadow-sm">
+              <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+              <span>Tambah Project CCTV</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs text-slate-600">
+            <thead class="bg-slate-50 text-slate-700 uppercase font-bold border-b border-slate-200 tracking-wider">
+              <tr>
+                <th class="py-3 px-4 text-center w-12">No</th>
+                <th class="py-3 px-4 w-36">Tanggal & Bulan</th>
+                <th class="py-3 px-4">Nama Project</th>
+                <th class="py-3 px-4 text-right">Total Nilai Project (Rp)</th>
+                <th class="py-3 px-4 text-right">Omset Jasa yang Didapatkan (Rp)</th>
+                <th class="py-3 px-4 text-center w-24">Rasio Jasa</th>
+                <th class="py-3 px-4 text-center btn-edit-only hidden w-28">Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="tbodyProjectsList" class="divide-y divide-slate-100 font-medium">
+              <!-- Dynamically populated -->
+            </tbody>
+            <tfoot id="tfootProjectsList" class="bg-slate-50 font-bold border-t-2 border-slate-200">
+              <tr>
+                <td colspan="3" class="py-3 px-4 text-slate-800 uppercase tracking-wider text-xs">TOTAL KESELURUHAN</td>
+                <td id="tfootTotalNilai" class="py-3 px-4 text-right text-emerald-700 text-sm">Rp 0</td>
+                <td id="tfootTotalOmset" class="py-3 px-4 text-right text-amber-700 text-sm">Rp 0</td>
+                <td id="tfootRatio" class="py-3 px-4 text-center text-slate-700 text-xs">-</td>
+                <td class="btn-edit-only hidden"></td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-white border-t border-slate-200 py-6 text-xs text-slate-500 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div class="flex items-center space-x-3">
+        <img src="/static/images/starcomp_logo.png" alt="Starcomp Indonesia" class="h-6 sm:h-7 w-auto object-contain">
+        <span class="text-slate-300">•</span>
+        <span>Jl. Rajawali Raya No. 37A, Condongcatur, Sleman, D.I. Yogyakarta</span>
+      </div>
+      <div>
+        <span>Terakhir sinkronisasi: <strong id="footerLastUpdated" class="text-slate-700">2026-10-13</strong></span>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- ================= MODAL: EDIT MONTHLY DATA ================= -->
+  <div id="modalEditMonthly" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 shadow-2xl border border-slate-200 space-y-4 max-h-[90vh] flex flex-col">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+        <div>
+          <h3 class="font-bold text-base text-slate-900">Edit Data Bulanan - Tahun <span id="modalEditYear">2026</span></h3>
+          <p class="text-xs text-slate-500">Pilih bulan dan perbarui nilai nota serta omset</p>
+        </div>
+        <button onclick="closeModal('modalEditMonthly')" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+
+      <div class="space-y-3 overflow-y-auto pr-1 flex-1">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="text-xs font-bold text-slate-700">Pilih Tahun</label>
+            <select id="editModalYearSelect" onchange="onEditModalYearChange(this.value)" class="w-full mt-1 p-2 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:outline-none">
+              <option value="2026">2026</option>
+              <option value="2025">2025</option>
+              <option value="2024">2024</option>
+              <option value="2023">2023</option>
+              <option value="2022">2022</option>
+              <option value="2021">2021</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-xs font-bold text-slate-700">Pilih Bulan</label>
+            <select id="editMonthSelect" onchange="loadMonthEditFields()" class="w-full mt-1 p-2 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:outline-none">
+              <!-- Dynamically populated -->
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="text-xs font-bold text-slate-700">Nota Masuk (Unit)</label>
+            <input type="number" id="editNotaMasuk" class="w-full mt-1 p-2 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:outline-none">
+          </div>
+          <div>
+            <label class="text-xs font-bold text-slate-700">Nota Selesai / Keluar (Unit)</label>
+            <input type="number" id="editNotaKeluar" class="w-full mt-1 p-2 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:outline-none">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="text-xs font-bold text-slate-700">Nota Cancel (Unit)</label>
+            <input type="number" id="editNotaCancel" class="w-full mt-1 p-2 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:outline-none">
+          </div>
+          <div>
+            <label class="text-xs font-bold text-slate-700">Omset Servis (Rupiah)</label>
+            <input type="number" id="editOmset" class="w-full mt-1 p-2 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:outline-none">
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end space-x-2 pt-3 border-t border-slate-200">
+        <button onclick="closeModal('modalEditMonthly')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Batal</button>
+        <button onclick="applyMonthEdit()" class="px-4 py-2 rounded-xl text-xs font-bold bg-blue-600 text-white hover:bg-blue-700">Simpan Perubahan Bulan Ini</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: ADD / EDIT PROJECT DIVISI CCTV ================= -->
+  <div id="modalEditProject" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+        <div class="flex items-center space-x-2">
+          <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold">
+            <i data-lucide="video" class="w-4 h-4"></i>
+          </div>
+          <h3 id="modalProjectTitle" class="font-bold text-base text-slate-900">Kelola Project CCTV</h3>
+        </div>
+        <button onclick="closeModal('modalEditProject')" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+
+      <input type="hidden" id="prjEditId">
+      <div class="space-y-4">
+        <div>
+          <label class="text-xs font-bold text-slate-700">Tanggal & Bulan Pelaksanaan <span class="text-rose-500">*</span></label>
+          <input type="date" id="prjInputDate" oninput="onProjectDateChange(this.value)" class="w-full mt-1.5 p-2.5 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:outline-none font-semibold text-slate-800">
+          <p id="prjDatePreview" class="text-[11px] text-emerald-600 mt-1 font-medium"></p>
+        </div>
+        <div>
+          <label class="text-xs font-bold text-slate-700">Nama Project (Hanya 2 Pilihan) <span class="text-rose-500">*</span></label>
+          <select id="prjInputName" class="w-full mt-1.5 p-2.5 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:outline-none font-semibold text-slate-800 bg-white cursor-pointer">
+            <option value="PC & LAPTOP">PC & LAPTOP</option>
+            <option value="CCTV & JARINGAN">CCTV & JARINGAN</option>
+          </select>
+          <p class="text-[11px] text-slate-500 mt-1">Hanya ada 2 pilihan project: <strong>pc&laptop</strong> serta <strong>cctv&jaringan</strong>.</p>
+        </div>
+        <div>
+          <label class="text-xs font-bold text-slate-700">Total Nilai Project (Rp) <span class="text-rose-500">*</span></label>
+          <input type="number" id="prjInputValue" placeholder="Contoh: 35000000" oninput="onProjectValueChange(this.value)" class="w-full mt-1.5 p-2.5 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:outline-none font-semibold">
+          <p id="prjValuePreview" class="text-[11px] text-emerald-600 mt-1 font-medium"></p>
+        </div>
+        <div>
+          <label class="text-xs font-bold text-slate-700">Omset Jasa yang Didapatkan (Rp) <span class="text-rose-500">*</span></label>
+          <input type="number" id="prjInputTechOmset" placeholder="Contoh: 14000000" oninput="onProjectOmsetChange(this.value)" class="w-full mt-1.5 p-2.5 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:outline-none font-semibold">
+          <p id="prjOmsetPreview" class="text-[11px] text-amber-600 mt-1 font-medium"></p>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end space-x-2 pt-3 border-t border-slate-200">
+        <button onclick="closeModal('modalEditProject')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Batal</button>
+        <button onclick="saveProject()" class="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-600 text-white hover:bg-emerald-700 flex items-center space-x-1.5 shadow-sm">
+          <i data-lucide="check" class="w-3.5 h-3.5"></i>
+          <span>Simpan Project</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: IMPORT EXCEL ================= -->
+  <div id="modalImportExcel" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+        <div class="flex items-center space-x-2">
+          <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold">
+            <i data-lucide="file-spreadsheet" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base text-slate-900">Import Data dari Excel</h3>
+        </div>
+        <button onclick="closeModal('modalImportExcel')" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+
+      <p class="text-xs text-slate-500 leading-relaxed">
+        Unggah file Excel (format <code>.xlsx</code>). Sistem akan membaca data bulanan, teknisi, dan project untuk mengupdate tampilan laporan seketika.
+      </p>
+
+      <div class="p-3 bg-blue-50 rounded-xl border border-blue-100 flex items-center justify-between">
+        <div class="text-xs text-blue-900">
+          <span class="font-bold">Belum punya formatnya?</span><br>
+          Unduh template Excel yang sudah siap diisi.
+        </div>
+        <a href="/api/template-excel" class="px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-xs font-bold transition-all shadow-xs flex items-center space-x-1">
+          <i data-lucide="download" class="w-3.5 h-3.5"></i>
+          <span>Unduh Template</span>
+        </a>
+      </div>
+
+      <div class="border-2 border-dashed border-slate-300 rounded-xl p-6 text-center hover:border-emerald-500 transition-colors bg-slate-50">
+        <input type="file" id="excelFileInput" accept=".xlsx, .xls" class="hidden" onchange="handleFileSelected(this)">
+        <label for="excelFileInput" class="cursor-pointer space-y-2 block">
+          <div class="w-12 h-12 rounded-full bg-emerald-50 text-emerald-600 mx-auto flex items-center justify-center">
+            <i data-lucide="upload-cloud" class="w-6 h-6"></i>
+          </div>
+          <div class="text-xs font-bold text-slate-700">Pilih berkas Excel atau Drag & Drop ke sini</div>
+          <div id="selectedFileName" class="text-xs text-slate-500">Maksimal ukuran file 16MB (.xlsx)</div>
+        </label>
+      </div>
+
+      <div class="flex items-center justify-end space-x-2 pt-2">
+        <button onclick="closeModal('modalImportExcel')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Batal</button>
+        <button id="btnSubmitImport" onclick="submitExcelImport()" disabled class="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-600 text-white opacity-50 cursor-not-allowed hover:bg-emerald-700 transition-all flex items-center space-x-1">
+          <i data-lucide="check" class="w-4 h-4"></i>
+          <span>Proses Import</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: AKSES GADGET & REMOTE (INTERNET / TAILSCALE / WIFI) ================= -->
+  <div id="modalQrCode" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 space-y-4 text-center">
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+        <div class="flex items-center space-x-2.5">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white flex items-center justify-center font-bold shadow-md shadow-blue-500/20">
+            <i data-lucide="smartphone" class="w-5 h-5"></i>
+          </div>
+          <div class="text-left">
+            <h3 class="font-bold text-base text-slate-900 leading-tight">Akses Gadget & Jarak Jauh</h3>
+            <p class="text-[11px] text-slate-500">Scan QR atau buka link dashboard di HP & laptop lain</p>
+          </div>
+        </div>
+        <button onclick="closeModal('modalQrCode')" class="p-1 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Network Mode Switcher (Tabs) -->
+      <div class="grid grid-cols-3 gap-1.5 p-1 bg-slate-100 rounded-xl">
+        <button id="netTabInternet" onclick="switchNetworkMode('internet')" class="py-2 px-1 text-xs font-bold rounded-lg transition-all flex flex-col items-center justify-center space-y-0.5 bg-white text-blue-700 shadow-sm">
+          <div class="flex items-center space-x-1">
+            <i data-lucide="globe" class="w-3.5 h-3.5 text-blue-600"></i>
+            <span>Internet</span>
+          </div>
+          <span class="text-[10px] text-emerald-600 font-semibold flex items-center space-x-0.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 inline-block animate-pulse"></span>
+            <span>Publik (SSL)</span>
+          </span>
+        </button>
+
+        <button id="netTabTailscale" onclick="switchNetworkMode('tailscale')" class="py-2 px-1 text-xs font-semibold rounded-lg transition-all flex flex-col items-center justify-center space-y-0.5 text-slate-600 hover:text-slate-900 hover:bg-white/60">
+          <div class="flex items-center space-x-1">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-indigo-600"></i>
+            <span>Tailscale</span>
+          </div>
+          <span class="text-[10px] text-indigo-600 font-semibold flex items-center space-x-0.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-indigo-500 inline-block"></span>
+            <span>Private Mesh</span>
+          </span>
+        </button>
+
+        <button id="netTabLocal" onclick="switchNetworkMode('local')" class="py-2 px-1 text-xs font-semibold rounded-lg transition-all flex flex-col items-center justify-center space-y-0.5 text-slate-600 hover:text-slate-900 hover:bg-white/60">
+          <div class="flex items-center space-x-1">
+            <i data-lucide="wifi" class="w-3.5 h-3.5 text-sky-600"></i>
+            <span>WiFi Lokal</span>
+          </div>
+          <span class="text-[10px] text-slate-500 font-semibold flex items-center space-x-0.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-slate-400 inline-block"></span>
+            <span>LAN Kantor</span>
+          </span>
+        </button>
+      </div>
+
+      <!-- Network Description Banner -->
+      <div id="netBannerDesc" class="p-3 bg-blue-50/70 rounded-xl border border-blue-100 text-left flex items-start space-x-2 text-xs text-blue-950">
+        <i id="netBannerIcon" data-lucide="globe" class="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5"></i>
+        <span id="netBannerText" class="leading-relaxed">
+          <strong>Akses Internet Publik:</strong> Dapat dibuka dari mana saja lewat browser HP / Laptop tanpa perlu VPN atau aplikasi tambahan.
+        </span>
+      </div>
+
+      <!-- QR Code Canvas Display -->
+      <div class="flex flex-col items-center justify-center p-3.5 bg-slate-50 rounded-2xl border border-slate-200">
+        <div id="modalQrCanvas" class="p-2.5 bg-white rounded-xl shadow-md border border-slate-100 flex items-center justify-center min-h-[170px] min-w-[170px]"></div>
+        <p class="text-[11px] text-slate-500 mt-2 font-medium">Scan menggunakan kamera HP / aplikasi QR Scanner</p>
+      </div>
+
+      <!-- Direct Link Input & Action Buttons -->
+      <div class="space-y-1.5 text-left">
+        <label class="text-[11px] font-bold text-slate-500 uppercase tracking-wider flex items-center justify-between">
+          <span>Tautan Langsung (Direct URL):</span>
+          <span id="netBadgeMode" class="text-[10px] font-semibold text-blue-700 bg-blue-100 px-1.5 py-0.5 rounded">HTTPS</span>
+        </label>
+        <div class="flex items-center space-x-2">
+          <input type="text" id="inputLocalNetworkUrl" readonly value="" class="flex-1 p-2 text-xs font-mono font-bold bg-slate-100 border border-slate-200 rounded-xl text-blue-700 select-all">
+          <button onclick="copyNetworkUrl()" title="Salin ke Clipboard" class="px-3 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold transition-all flex items-center space-x-1 shadow-sm flex-shrink-0">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            <span>Salin</span>
+          </button>
+          <a id="btnOpenNetworkUrl" href="#" target="_blank" rel="noopener noreferrer" title="Buka di Tab Baru" class="px-3 py-2 bg-slate-800 hover:bg-slate-900 text-white rounded-xl text-xs font-bold transition-all flex items-center space-x-1 shadow-sm flex-shrink-0">
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            <span>Buka</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Tips Banner -->
+      <div id="netTipBox" class="p-2.5 bg-emerald-50 rounded-xl border border-emerald-100 text-left flex items-start space-x-2 text-xs text-emerald-900">
+        <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5"></i>
+        <span id="netTipText" class="text-[11px] leading-relaxed"><strong>Status:</strong> Terhubung aman via Tailscale Funnel dengan enkripsi TLS resmi.</span>
+      </div>
+
+      <div class="pt-1">
+        <button onclick="closeModal('modalQrCode')" class="w-full py-2 bg-slate-800 hover:bg-slate-900 text-white rounded-xl text-xs font-bold transition-all">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: GOOGLE SHEETS LIVE SYNC ================= -->
+  <div id="modalGoogleSheets" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 space-y-4 max-h-[90vh] flex flex-col">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+        <div class="flex items-center space-x-2">
+          <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold">
+            <i data-lucide="sheet" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base text-slate-900">Sinkronisasi Google Sheets Online</h3>
+        </div>
+        <button onclick="closeModal('modalGoogleSheets')" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+
+      <p class="text-xs text-slate-600 leading-relaxed">
+        Edit data laporan secara kolaboratif di spreadsheet online Google Sheets, lalu sinkronkan langsung ke dashboard ini secara real-time.
+      </p>
+
+      <div class="space-y-3 flex-1 overflow-y-auto pr-1">
+        <div>
+          <label class="text-xs font-bold text-slate-700">Tautan / URL Google Sheets Anda:</label>
+          <input type="text" id="inputGoogleSheetsUrl" placeholder="https://docs.google.com/spreadsheets/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/edit" class="w-full mt-1.5 p-2.5 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+          <span class="text-[11px] text-slate-400 mt-1 block">Pastikan Google Sheet dibagikan dengan akses: <em>"Siapa saja yang memiliki link dapat melihat"</em>.</span>
+        </div>
+
+        <div class="flex items-center justify-between p-3 bg-slate-50 rounded-xl border border-slate-200">
+          <div>
+            <div class="text-xs font-bold text-slate-800">Auto-Sync Berkala</div>
+            <div class="text-[11px] text-slate-500">Tarik pembaruan Google Sheets otomatis tiap 30 detik</div>
+          </div>
+          <label class="relative inline-flex items-center cursor-pointer">
+            <input type="checkbox" id="checkAutoSyncGSheets" onchange="toggleAutoSyncGSheets(this)" class="sr-only peer">
+            <div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-emerald-600"></div>
+          </label>
+        </div>
+
+        <!-- Panduan Ringkas -->
+        <div class="bg-blue-50/70 p-3.5 rounded-xl border border-blue-100 text-xs text-blue-900 space-y-1.5">
+          <div class="font-bold flex items-center space-x-1">
+            <i data-lucide="info" class="w-4 h-4 text-blue-600"></i>
+            <span>3 Langkah Mudah Menggunakan Google Sheets:</span>
+          </div>
+          <ol class="list-decimal list-inside space-y-1 text-[11px] text-blue-800">
+            <li>Ekspor data saat ini ke Excel lewat tombol download di atas.</li>
+            <li>Unggah file Excel tersebut ke Google Drive dan buka sebagai <strong>Google Sheets</strong>.</li>
+            <li>Klik tombol <strong>Bagikan (Share)</strong> ➔ ubah ke <em>Anyone with the link can view</em> ➔ Salin link dan tempel di form ini.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end space-x-2 pt-3 border-t border-slate-200">
+        <button onclick="closeModal('modalGoogleSheets')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Batal</button>
+        <button id="btnSyncGSheets" onclick="submitGoogleSheetsSync()" class="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white transition-all flex items-center space-x-1.5 shadow-sm">
+          <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+          <span>Sinkronkan Sekarang</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 space-y-2 pointer-events-none"></div>
+
+  <!-- Frontend Logic -->
+  <script src="/static/js/app.js?v=20261022_v4"></script>
+</body>
+</html>

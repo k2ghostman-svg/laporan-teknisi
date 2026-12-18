@@ -1,0 +1,20 @@
+[Unit]
+Description=STARCOMP Rajawali Laporan Performa Teknisi Web Service
+After=network.target tailscaled.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=/home/bengkel/laporan-teknisi
+ExecStart=/usr/bin/python3 /home/bengkel/laporan-teknisi/app.py
+ExecStartPost=/bin/sh -c 'sleep 2; /usr/bin/tailscale funnel --bg --yes 5000 || true'
+Restart=always
+RestartSec=1s
+Environment=PYTHONUNBUFFERED=1
+Environment=PORT=5000
+TimeoutStopSec=15s
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

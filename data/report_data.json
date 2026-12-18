@@ -1,0 +1,2156 @@
+{
+  "annual_summaries": {
+    "2021": {
+      "year": 2021,
+      "total_nota_masuk": 2070,
+      "total_nota_keluar": 2003,
+      "total_nota_cancel": 192,
+      "total_omset": 301981000,
+      "completion_rate": 96.8,
+      "cancel_rate": 9.3,
+      "avg_monthly_omset": 25165083
+    },
+    "2022": {
+      "year": 2022,
+      "total_nota_masuk": 3317,
+      "total_nota_keluar": 3285,
+      "total_nota_cancel": 304,
+      "total_omset": 525529500,
+      "completion_rate": 99.0,
+      "cancel_rate": 9.2,
+      "avg_monthly_omset": 43794125,
+      "growth_omset_vs_last_year": 74.0,
+      "growth_nota_vs_last_year": 64.0,
+      "growth_nota_comparisons": {
+        "1": {
+          "percent": 64.0,
+          "diff_nota": 1282,
+          "base_year": 2021,
+          "label": "vs 2021 (1 Tahun Lalu)"
+        }
+      },
+      "growth_omset_comparisons": {
+        "1": {
+          "percent": 74.0,
+          "diff_omset": 223548500,
+          "base_year": 2021,
+          "label": "vs 2021 (1 Tahun Lalu)"
+        }
+      }
+    },
+    "2023": {
+      "year": 2023,
+      "total_nota_masuk": 4270,
+      "total_nota_keluar": 4266,
+      "total_nota_cancel": 346,
+      "total_omset": 762281500,
+      "completion_rate": 99.9,
+      "cancel_rate": 8.1,
+      "avg_monthly_omset": 63523458,
+      "growth_omset_vs_last_year": 45.1,
+      "growth_nota_vs_last_year": 29.9,
+      "growth_omset_vs_2_years_ago": 152.4,
+      "growth_nota_vs_2_years_ago": 113.0,
+      "growth_nota_comparisons": {
+        "1": {
+          "percent": 29.9,
+          "diff_nota": 981,
+          "base_year": 2022,
+          "label": "vs 2022 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 113.0,
+          "diff_nota": 2263,
+          "base_year": 2021,
+          "label": "vs 2021 (2 Tahun Lalu)"
+        }
+      },
+      "growth_omset_comparisons": {
+        "1": {
+          "percent": 45.1,
+          "diff_omset": 236752000,
+          "base_year": 2022,
+          "label": "vs 2022 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 152.4,
+          "diff_omset": 460300500,
+          "base_year": 2021,
+          "label": "vs 2021 (2 Tahun Lalu)"
+        }
+      }
+    },
+    "2024": {
+      "year": 2024,
+      "total_nota_masuk": 5033,
+      "total_nota_keluar": 4829,
+      "total_nota_cancel": 371,
+      "total_omset": 837358000,
+      "completion_rate": 95.9,
+      "cancel_rate": 7.4,
+      "avg_monthly_omset": 69779833,
+      "growth_omset_vs_last_year": 9.8,
+      "growth_nota_vs_last_year": 13.2,
+      "growth_omset_vs_2_years_ago": 59.3,
+      "growth_nota_vs_2_years_ago": 47.0,
+      "growth_nota_comparisons": {
+        "1": {
+          "percent": 13.2,
+          "diff_nota": 563,
+          "base_year": 2023,
+          "label": "vs 2023 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 47.0,
+          "diff_nota": 1544,
+          "base_year": 2022,
+          "label": "vs 2022 (2 Tahun Lalu)"
+        },
+        "3": {
+          "percent": 141.1,
+          "diff_nota": 2826,
+          "base_year": 2021,
+          "label": "vs 2021 (3 Tahun Lalu)"
+        }
+      },
+      "growth_omset_comparisons": {
+        "1": {
+          "percent": 9.8,
+          "diff_omset": 75076500,
+          "base_year": 2023,
+          "label": "vs 2023 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 59.3,
+          "diff_omset": 311828500,
+          "base_year": 2022,
+          "label": "vs 2022 (2 Tahun Lalu)"
+        },
+        "3": {
+          "percent": 177.3,
+          "diff_omset": 535377000,
+          "base_year": 2021,
+          "label": "vs 2021 (3 Tahun Lalu)"
+        }
+      }
+    },
+    "2025": {
+      "year": 2025,
+      "total_nota_masuk": 4819,
+      "total_nota_keluar": 4590,
+      "total_nota_cancel": 409,
+      "total_omset": 936039900,
+      "completion_rate": 95.2,
+      "cancel_rate": 8.5,
+      "avg_monthly_omset": 78003325,
+      "growth_omset_vs_last_year": 11.8,
+      "growth_nota_vs_last_year": -4.9,
+      "growth_omset_vs_2_years_ago": 22.8,
+      "growth_nota_vs_2_years_ago": 7.6,
+      "growth_nota_comparisons": {
+        "1": {
+          "percent": -4.9,
+          "diff_nota": -239,
+          "base_year": 2024,
+          "label": "vs 2024 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 7.6,
+          "diff_nota": 324,
+          "base_year": 2023,
+          "label": "vs 2023 (2 Tahun Lalu)"
+        },
+        "3": {
+          "percent": 39.7,
+          "diff_nota": 1305,
+          "base_year": 2022,
+          "label": "vs 2022 (3 Tahun Lalu)"
+        },
+        "4": {
+          "percent": 129.2,
+          "diff_nota": 2587,
+          "base_year": 2021,
+          "label": "vs 2021 (4 Tahun Lalu)"
+        }
+      },
+      "growth_omset_comparisons": {
+        "1": {
+          "percent": 11.8,
+          "diff_omset": 98681900,
+          "base_year": 2024,
+          "label": "vs 2024 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 22.8,
+          "diff_omset": 173758400,
+          "base_year": 2023,
+          "label": "vs 2023 (2 Tahun Lalu)"
+        },
+        "3": {
+          "percent": 78.1,
+          "diff_omset": 410510400,
+          "base_year": 2022,
+          "label": "vs 2022 (3 Tahun Lalu)"
+        },
+        "4": {
+          "percent": 210.0,
+          "diff_omset": 634058900,
+          "base_year": 2021,
+          "label": "vs 2021 (4 Tahun Lalu)"
+        }
+      }
+    },
+    "2026": {
+      "year": 2026,
+      "total_nota_masuk": 4187,
+      "total_nota_keluar": 4120,
+      "total_nota_cancel": 463,
+      "total_omset": 977405500,
+      "completion_rate": 98.4,
+      "cancel_rate": 11.1,
+      "avg_monthly_omset": 81450458,
+      "growth_omset_vs_last_year": 4.4,
+      "growth_nota_vs_last_year": -10.2,
+      "growth_omset_vs_2_years_ago": 16.7,
+      "growth_nota_vs_2_years_ago": -14.7,
+      "growth_nota_comparisons": {
+        "1": {
+          "percent": -10.2,
+          "diff_nota": -470,
+          "base_year": 2025,
+          "label": "vs 2025 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": -14.7,
+          "diff_nota": -709,
+          "base_year": 2024,
+          "label": "vs 2024 (2 Tahun Lalu)"
+        },
+        "3": {
+          "percent": -3.4,
+          "diff_nota": -146,
+          "base_year": 2023,
+          "label": "vs 2023 (3 Tahun Lalu)"
+        },
+        "4": {
+          "percent": 25.4,
+          "diff_nota": 835,
+          "base_year": 2022,
+          "label": "vs 2022 (4 Tahun Lalu)"
+        },
+        "5": {
+          "percent": 105.7,
+          "diff_nota": 2117,
+          "base_year": 2021,
+          "label": "vs 2021 (5 Tahun Lalu)"
+        }
+      },
+      "growth_omset_comparisons": {
+        "1": {
+          "percent": 4.4,
+          "diff_omset": 41365600,
+          "base_year": 2025,
+          "label": "vs 2025 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 16.7,
+          "diff_omset": 140047500,
+          "base_year": 2024,
+          "label": "vs 2024 (2 Tahun Lalu)"
+        },
+        "3": {
+          "percent": 28.2,
+          "diff_omset": 215124000,
+          "base_year": 2023,
+          "label": "vs 2023 (3 Tahun Lalu)"
+        },
+        "4": {
+          "percent": 86.0,
+          "diff_omset": 451876000,
+          "base_year": 2022,
+          "label": "vs 2022 (4 Tahun Lalu)"
+        },
+        "5": {
+          "percent": 223.7,
+          "diff_omset": 675424500,
+          "base_year": 2021,
+          "label": "vs 2021 (5 Tahun Lalu)"
+        }
+      }
+    }
+  },
+  "available_years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022,
+    2021
+  ],
+  "cctv_division": {
+    "description": "Pencatatan performa project Divisi CCTV: tanggal, bulan, nama project, total nilai project, serta omset jasa yang didapatkan.",
+    "division_name": "Divisi CCTV",
+    "kpi": {
+      "total_projects": 57,
+      "total_nilai_project": 231226500,
+      "total_omset_jasa": 66636500,
+      "total_contract_value": 231226500,
+      "total_tech_omset": 66636500,
+      "pct_tech_omset_contribution": 7.2,
+      "pct_store_omset_contribution": 6.8,
+      "total_techs_annual_omset": 928000000,
+      "annual_store_omset": 977405500,
+      "monthly_breakdown": {
+        "Juni": {
+          "count": 9,
+          "total_nilai_project": 14430000,
+          "omset_jasa": 4425000
+        },
+        "Juli": {
+          "count": 14,
+          "total_nilai_project": 62614000,
+          "omset_jasa": 16119000
+        },
+        "Agustus": {
+          "count": 1,
+          "total_nilai_project": 4250000,
+          "omset_jasa": 3600000
+        },
+        "September": {
+          "count": 3,
+          "total_nilai_project": 56775500,
+          "omset_jasa": 13085000
+        },
+        "Oktober": {
+          "count": 8,
+          "total_nilai_project": 59148000,
+          "omset_jasa": 17730000
+        },
+        "November": {
+          "count": 15,
+          "total_nilai_project": 27389000,
+          "omset_jasa": 9000000
+        },
+        "Desember": {
+          "count": 7,
+          "total_nilai_project": 6620000,
+          "omset_jasa": 2677500
+        }
+      },
+      "monthly_category_breakdown": {
+        "Juni": {
+          "PC & LAPTOP": {
+            "count": 3,
+            "total_nilai_project": 800000,
+            "omset_jasa": 800000,
+            "rasio_jasa": 100.0
+          },
+          "CCTV & JARINGAN": {
+            "count": 6,
+            "total_nilai_project": 13630000,
+            "omset_jasa": 3625000,
+            "rasio_jasa": 26.6
+          }
+        },
+        "Juli": {
+          "PC & LAPTOP": {
+            "count": 5,
+            "total_nilai_project": 16410000,
+            "omset_jasa": 3800000,
+            "rasio_jasa": 23.2
+          },
+          "CCTV & JARINGAN": {
+            "count": 9,
+            "total_nilai_project": 46204000,
+            "omset_jasa": 12319000,
+            "rasio_jasa": 26.7
+          }
+        },
+        "Agustus": {
+          "PC & LAPTOP": {
+            "count": 1,
+            "total_nilai_project": 4250000,
+            "omset_jasa": 3600000,
+            "rasio_jasa": 84.7
+          },
+          "CCTV & JARINGAN": {
+            "count": 0,
+            "total_nilai_project": 0,
+            "omset_jasa": 0,
+            "rasio_jasa": 0.0
+          }
+        },
+        "September": {
+          "PC & LAPTOP": {
+            "count": 1,
+            "total_nilai_project": 2700000,
+            "omset_jasa": 2700000,
+            "rasio_jasa": 100.0
+          },
+          "CCTV & JARINGAN": {
+            "count": 2,
+            "total_nilai_project": 54075500,
+            "omset_jasa": 10385000,
+            "rasio_jasa": 19.2
+          }
+        },
+        "Oktober": {
+          "PC & LAPTOP": {
+            "count": 0,
+            "total_nilai_project": 0,
+            "omset_jasa": 0,
+            "rasio_jasa": 0.0
+          },
+          "CCTV & JARINGAN": {
+            "count": 8,
+            "total_nilai_project": 59148000,
+            "omset_jasa": 17730000,
+            "rasio_jasa": 30.0
+          }
+        },
+        "November": {
+          "PC & LAPTOP": {
+            "count": 5,
+            "total_nilai_project": 17179000,
+            "omset_jasa": 4825000,
+            "rasio_jasa": 28.1
+          },
+          "CCTV & JARINGAN": {
+            "count": 10,
+            "total_nilai_project": 10210000,
+            "omset_jasa": 4175000,
+            "rasio_jasa": 40.9
+          }
+        },
+        "Desember": {
+          "PC & LAPTOP": {
+            "count": 2,
+            "total_nilai_project": 1425000,
+            "omset_jasa": 1325000,
+            "rasio_jasa": 93.0
+          },
+          "CCTV & JARINGAN": {
+            "count": 5,
+            "total_nilai_project": 5195000,
+            "omset_jasa": 1352500,
+            "rasio_jasa": 26.0
+          }
+        }
+      },
+      "category_totals": {
+        "PC & LAPTOP": {
+          "count": 17,
+          "total_nilai_project": 42764000,
+          "omset_jasa": 17050000,
+          "rasio_jasa": 39.9
+        },
+        "CCTV & JARINGAN": {
+          "count": 40,
+          "total_nilai_project": 188462500,
+          "omset_jasa": 49586500,
+          "rasio_jasa": 26.3
+        }
+      },
+      "allowed_project_names": [
+        "PC & LAPTOP",
+        "CCTV & JARINGAN"
+      ]
+    },
+    "projects": [
+      {
+        "id": "CCTV-01",
+        "tanggal": "2026-06-04",
+        "bulan": "Juni",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 125000,
+        "omset_jasa": 125000
+      },
+      {
+        "id": "CCTV-02",
+        "tanggal": "2026-06-06",
+        "bulan": "Juni",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 200000,
+        "omset_jasa": 200000
+      },
+      {
+        "id": "CCTV-03",
+        "tanggal": "2026-06-19",
+        "bulan": "Juni",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 300000,
+        "omset_jasa": 300000
+      },
+      {
+        "id": "CCTV-04",
+        "tanggal": "2026-06-19",
+        "bulan": "Juni",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 300000,
+        "omset_jasa": 300000
+      },
+      {
+        "id": "CCTV-05",
+        "tanggal": "2026-06-19",
+        "bulan": "Juni",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 8910000,
+        "omset_jasa": 2450000
+      },
+      {
+        "id": "CCTV-06",
+        "tanggal": "2026-06-23",
+        "bulan": "Juni",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 960000,
+        "omset_jasa": 175000
+      },
+      {
+        "id": "CCTV-07",
+        "tanggal": "2026-06-23",
+        "bulan": "Juni",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1950000,
+        "omset_jasa": 375000
+      },
+      {
+        "id": "CCTV-08",
+        "tanggal": "2026-06-19",
+        "bulan": "Juni",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 200000,
+        "omset_jasa": 200000
+      },
+      {
+        "id": "CCTV-09",
+        "tanggal": "2026-06-23",
+        "bulan": "Juni",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1485000,
+        "omset_jasa": 300000
+      },
+      {
+        "id": "CCTV-10",
+        "tanggal": "2026-07-01",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1095000,
+        "omset_jasa": 437000
+      },
+      {
+        "id": "CCTV-11",
+        "tanggal": "2026-07-08",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 7181000,
+        "omset_jasa": 1750000
+      },
+      {
+        "id": "CCTV-12",
+        "tanggal": "2026-07-03",
+        "bulan": "Juli",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 5500000,
+        "omset_jasa": 50000
+      },
+      {
+        "id": "CCTV-13",
+        "tanggal": "2026-07-13",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 6717000,
+        "omset_jasa": 1840000
+      },
+      {
+        "id": "CCTV-14",
+        "tanggal": "2026-07-01",
+        "bulan": "Juli",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 0,
+        "omset_jasa": 100000
+      },
+      {
+        "id": "CCTV-15",
+        "tanggal": "2026-07-01",
+        "bulan": "Juli",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 3300000,
+        "omset_jasa": 3300000
+      },
+      {
+        "id": "CCTV-16",
+        "tanggal": "2026-07-03",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 960000,
+        "omset_jasa": 100000
+      },
+      {
+        "id": "CCTV-17",
+        "tanggal": "2026-07-06",
+        "bulan": "Juli",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 4000000,
+        "omset_jasa": 150000
+      },
+      {
+        "id": "CCTV-18",
+        "tanggal": "2026-07-06",
+        "bulan": "Juli",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 3610000,
+        "omset_jasa": 200000
+      },
+      {
+        "id": "CCTV-19",
+        "tanggal": "2026-07-15",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 801000,
+        "omset_jasa": 400000
+      },
+      {
+        "id": "CCTV-20",
+        "tanggal": "2026-07-23",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 8840000,
+        "omset_jasa": 3072000
+      },
+      {
+        "id": "CCTV-21",
+        "tanggal": "2026-07-29",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 18140000,
+        "omset_jasa": 4140000
+      },
+      {
+        "id": "CCTV-22",
+        "tanggal": "2026-07-30",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1255000,
+        "omset_jasa": 375000
+      },
+      {
+        "id": "CCTV-23",
+        "tanggal": "2026-07-30",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1215000,
+        "omset_jasa": 205000
+      },
+      {
+        "id": "CCTV-24",
+        "tanggal": "2026-08-01",
+        "bulan": "Agustus",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 4250000,
+        "omset_jasa": 3600000
+      },
+      {
+        "id": "CCTV-25",
+        "tanggal": "2026-09-01",
+        "bulan": "September",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 2700000,
+        "omset_jasa": 2700000
+      },
+      {
+        "id": "CCTV-26",
+        "tanggal": "2026-09-23",
+        "bulan": "September",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 275000,
+        "omset_jasa": 275000
+      },
+      {
+        "id": "CCTV-27",
+        "tanggal": "2026-09-22",
+        "bulan": "September",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 53800500,
+        "omset_jasa": 10110000
+      },
+      {
+        "id": "CCTV-28",
+        "tanggal": "2026-10-07",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 2225000,
+        "omset_jasa": 550000
+      },
+      {
+        "id": "CCTV-29",
+        "tanggal": "2026-10-10",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 15400000,
+        "omset_jasa": 3353000
+      },
+      {
+        "id": "CCTV-30",
+        "tanggal": "2026-10-13",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 28800000,
+        "omset_jasa": 5162000
+      },
+      {
+        "id": "CCTV-31",
+        "tanggal": "2026-10-13",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 785000,
+        "omset_jasa": 435000
+      },
+      {
+        "id": "CCTV-32",
+        "tanggal": "2026-10-16",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 3500000,
+        "omset_jasa": 1030000
+      },
+      {
+        "id": "CCTV-33",
+        "tanggal": "2026-10-20",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 4250000,
+        "omset_jasa": 300000
+      },
+      {
+        "id": "CCTV-34",
+        "tanggal": "2026-10-20",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 0,
+        "omset_jasa": 6400000
+      },
+      {
+        "id": "CCTV-35",
+        "tanggal": "2026-10-22",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 4188000,
+        "omset_jasa": 500000
+      },
+      {
+        "id": "CCTV-36",
+        "tanggal": "2026-11-03",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 905000,
+        "omset_jasa": 125000
+      },
+      {
+        "id": "CCTV-37",
+        "tanggal": "2026-11-06",
+        "bulan": "November",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 875000,
+        "omset_jasa": 875000
+      },
+      {
+        "id": "CCTV-38",
+        "tanggal": "2026-11-06",
+        "bulan": "November",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 1800000,
+        "omset_jasa": 1800000
+      },
+      {
+        "id": "CCTV-39",
+        "tanggal": "2026-11-06",
+        "bulan": "November",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 1750000,
+        "omset_jasa": 1750000
+      },
+      {
+        "id": "CCTV-40",
+        "tanggal": "2026-11-30",
+        "bulan": "November",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 12554000,
+        "omset_jasa": 150000
+      },
+      {
+        "id": "CCTV-41",
+        "tanggal": "2026-11-16",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1130000,
+        "omset_jasa": 530000
+      },
+      {
+        "id": "CCTV-42",
+        "tanggal": "2026-11-16",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 600000,
+        "omset_jasa": 300000
+      },
+      {
+        "id": "CCTV-43",
+        "tanggal": "2026-11-16",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 650000,
+        "omset_jasa": 50000
+      },
+      {
+        "id": "CCTV-44",
+        "tanggal": "2026-11-17",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 150000,
+        "omset_jasa": 150000
+      },
+      {
+        "id": "CCTV-45",
+        "tanggal": "2026-11-23",
+        "bulan": "November",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 200000,
+        "omset_jasa": 250000
+      },
+      {
+        "id": "CCTV-46",
+        "tanggal": "2026-11-24",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 200000,
+        "omset_jasa": 150000
+      },
+      {
+        "id": "CCTV-47",
+        "tanggal": "2026-11-23",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1500000,
+        "omset_jasa": 170000
+      },
+      {
+        "id": "CCTV-48",
+        "tanggal": "2026-11-25",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 3500000,
+        "omset_jasa": 700000
+      },
+      {
+        "id": "CCTV-49",
+        "tanggal": "2026-11-30",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1575000,
+        "omset_jasa": 500000
+      },
+      {
+        "id": "CCTV-50",
+        "tanggal": "2026-11-30",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 0,
+        "omset_jasa": 1500000
+      },
+      {
+        "id": "CCTV-51",
+        "tanggal": "2026-12-01",
+        "bulan": "Desember",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 1175000,
+        "omset_jasa": 1175000
+      },
+      {
+        "id": "CCTV-52",
+        "tanggal": "2026-11-24",
+        "bulan": "Desember",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 2535000,
+        "omset_jasa": 435000
+      },
+      {
+        "id": "CCTV-53",
+        "tanggal": "2026-11-23",
+        "bulan": "Desember",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 525000,
+        "omset_jasa": 230000
+      },
+      {
+        "id": "CCTV-54",
+        "tanggal": "2026-12-02",
+        "bulan": "Desember",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 800000,
+        "omset_jasa": 345000
+      },
+      {
+        "id": "CCTV-55",
+        "tanggal": "2026-12-03",
+        "bulan": "Desember",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 250000,
+        "omset_jasa": 150000
+      },
+      {
+        "id": "CCTV-56",
+        "tanggal": "2026-12-15",
+        "bulan": "Desember",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 175000,
+        "omset_jasa": 142500
+      },
+      {
+        "id": "CCTV-57",
+        "tanggal": "2026-12-10",
+        "bulan": "Desember",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1160000,
+        "omset_jasa": 200000
+      }
+    ]
+  },
+  "company": {
+    "address": "Jl. Rajawali Raya No. 37A, Condongcatur, Depok, Sleman, D.I. Yogyakarta 55582",
+    "branch": "Cabang Rajawali (Headquarter)",
+    "last_updated": "2026-10-13",
+    "logo_url": "/static/images/starcomp_logo.png",
+    "name": "STARCOMP INDONESIA",
+    "phone": "0812-2828-5656 / (0274) 888-xxx",
+    "report_title": "Laporan Performa Teknisi & Kinerja Tahunan",
+    "tagline": "Pusat Solusi Servis Komputer, Laptop, CCTV & Infrastruktur IT Terlengkap",
+    "website": "https://starcompjogja.com"
+  },
+  "current_year": 2026,
+  "monthly_data": {
+    "2021": [
+      {
+        "month": "Januari",
+        "omset": 8970000,
+        "nota_masuk": 109,
+        "nota_keluar": 102,
+        "nota_cancel": 192
+      },
+      {
+        "month": "Februari",
+        "omset": 25328000,
+        "nota_masuk": 158,
+        "nota_keluar": 158,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Maret",
+        "omset": 23549000,
+        "nota_masuk": 154,
+        "nota_keluar": 146,
+        "nota_cancel": 0
+      },
+      {
+        "month": "April",
+        "omset": 22033000,
+        "nota_masuk": 146,
+        "nota_keluar": 153,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Mei",
+        "omset": 20977000,
+        "nota_masuk": 121,
+        "nota_keluar": 124,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Juni",
+        "omset": 21638000,
+        "nota_masuk": 140,
+        "nota_keluar": 134,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Juli",
+        "omset": 21950000,
+        "nota_masuk": 162,
+        "nota_keluar": 153,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Agustus",
+        "omset": 27477000,
+        "nota_masuk": 216,
+        "nota_keluar": 215,
+        "nota_cancel": 0
+      },
+      {
+        "month": "September",
+        "omset": 30713000,
+        "nota_masuk": 196,
+        "nota_keluar": 193,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Oktober",
+        "omset": 27566000,
+        "nota_masuk": 205,
+        "nota_keluar": 200,
+        "nota_cancel": 0
+      },
+      {
+        "month": "November",
+        "omset": 32028000,
+        "nota_masuk": 229,
+        "nota_keluar": 200,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Desember",
+        "omset": 39752000,
+        "nota_masuk": 234,
+        "nota_keluar": 225,
+        "nota_cancel": 0
+      }
+    ],
+    "2022": [
+      {
+        "month": "Januari",
+        "omset": 41880000,
+        "nota_masuk": 239,
+        "nota_keluar": 248,
+        "nota_cancel": 304
+      },
+      {
+        "month": "Februari",
+        "omset": 30692000,
+        "nota_masuk": 241,
+        "nota_keluar": 233,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Maret",
+        "omset": 33525000,
+        "nota_masuk": 248,
+        "nota_keluar": 266,
+        "nota_cancel": 0
+      },
+      {
+        "month": "April",
+        "omset": 39437000,
+        "nota_masuk": 224,
+        "nota_keluar": 252,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Mei",
+        "omset": 35430000,
+        "nota_masuk": 240,
+        "nota_keluar": 229,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Juni",
+        "omset": 53818000,
+        "nota_masuk": 314,
+        "nota_keluar": 298,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Juli",
+        "omset": 48398000,
+        "nota_masuk": 299,
+        "nota_keluar": 302,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Agustus",
+        "omset": 37672000,
+        "nota_masuk": 242,
+        "nota_keluar": 257,
+        "nota_cancel": 0
+      },
+      {
+        "month": "September",
+        "omset": 47142500,
+        "nota_masuk": 273,
+        "nota_keluar": 250,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Oktober",
+        "omset": 34718000,
+        "nota_masuk": 313,
+        "nota_keluar": 294,
+        "nota_cancel": 0
+      },
+      {
+        "month": "November",
+        "omset": 60270000,
+        "nota_masuk": 332,
+        "nota_keluar": 314,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Desember",
+        "omset": 62547000,
+        "nota_masuk": 352,
+        "nota_keluar": 342,
+        "nota_cancel": 0
+      }
+    ],
+    "2023": [
+      {
+        "month": "Januari",
+        "omset": 63094500,
+        "nota_masuk": 328,
+        "nota_keluar": 335,
+        "nota_cancel": 346
+      },
+      {
+        "month": "Februari",
+        "omset": 64046000,
+        "nota_masuk": 345,
+        "nota_keluar": 324,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Maret",
+        "omset": 79053000,
+        "nota_masuk": 400,
+        "nota_keluar": 412,
+        "nota_cancel": 0
+      },
+      {
+        "month": "April",
+        "omset": 46183000,
+        "nota_masuk": 271,
+        "nota_keluar": 309,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Mei",
+        "omset": 59548000,
+        "nota_masuk": 377,
+        "nota_keluar": 333,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Juni",
+        "omset": 58600500,
+        "nota_masuk": 349,
+        "nota_keluar": 366,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Juli",
+        "omset": 67444000,
+        "nota_masuk": 388,
+        "nota_keluar": 366,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Agustus",
+        "omset": 77457000,
+        "nota_masuk": 387,
+        "nota_keluar": 392,
+        "nota_cancel": 0
+      },
+      {
+        "month": "September",
+        "omset": 60339000,
+        "nota_masuk": 352,
+        "nota_keluar": 345,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Oktober",
+        "omset": 53650000,
+        "nota_masuk": 350,
+        "nota_keluar": 341,
+        "nota_cancel": 0
+      },
+      {
+        "month": "November",
+        "omset": 68902500,
+        "nota_masuk": 355,
+        "nota_keluar": 371,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Desember",
+        "omset": 63964000,
+        "nota_masuk": 368,
+        "nota_keluar": 372,
+        "nota_cancel": 0
+      }
+    ],
+    "2024": [
+      {
+        "month": "Januari",
+        "omset": 60655000,
+        "nota_masuk": 378,
+        "nota_keluar": 314,
+        "nota_cancel": 371
+      },
+      {
+        "month": "Februari",
+        "omset": 69385000,
+        "nota_masuk": 433,
+        "nota_keluar": 434,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Maret",
+        "omset": 70727000,
+        "nota_masuk": 438,
+        "nota_keluar": 432,
+        "nota_cancel": 0
+      },
+      {
+        "month": "April",
+        "omset": 57526000,
+        "nota_masuk": 376,
+        "nota_keluar": 345,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Mei",
+        "omset": 62903000,
+        "nota_masuk": 435,
+        "nota_keluar": 462,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Juni",
+        "omset": 66121000,
+        "nota_masuk": 431,
+        "nota_keluar": 425,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Juli",
+        "omset": 66810000,
+        "nota_masuk": 403,
+        "nota_keluar": 384,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Agustus",
+        "omset": 75154000,
+        "nota_masuk": 410,
+        "nota_keluar": 374,
+        "nota_cancel": 0
+      },
+      {
+        "month": "September",
+        "omset": 71422000,
+        "nota_masuk": 423,
+        "nota_keluar": 430,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Oktober",
+        "omset": 84376000,
+        "nota_masuk": 433,
+        "nota_keluar": 391,
+        "nota_cancel": 0
+      },
+      {
+        "month": "November",
+        "omset": 78990000,
+        "nota_masuk": 465,
+        "nota_keluar": 424,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Desember",
+        "omset": 73289000,
+        "nota_masuk": 408,
+        "nota_keluar": 414,
+        "nota_cancel": 0
+      }
+    ],
+    "2025": [
+      {
+        "month": "Januari",
+        "omset": 85570000,
+        "nota_masuk": 469,
+        "nota_keluar": 441,
+        "nota_cancel": 409
+      },
+      {
+        "month": "Februari",
+        "omset": 68010000,
+        "nota_masuk": 381,
+        "nota_keluar": 383,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Maret",
+        "omset": 87301000,
+        "nota_masuk": 482,
+        "nota_keluar": 464,
+        "nota_cancel": 0
+      },
+      {
+        "month": "April",
+        "omset": 95350000,
+        "nota_masuk": 464,
+        "nota_keluar": 400,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Mei",
+        "omset": 80272000,
+        "nota_masuk": 429,
+        "nota_keluar": 422,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Juni",
+        "omset": 74334000,
+        "nota_masuk": 368,
+        "nota_keluar": 359,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Juli",
+        "omset": 75114000,
+        "nota_masuk": 378,
+        "nota_keluar": 364,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Agustus",
+        "omset": 62390000,
+        "nota_masuk": 337,
+        "nota_keluar": 328,
+        "nota_cancel": 0
+      },
+      {
+        "month": "September",
+        "omset": 78361000,
+        "nota_masuk": 383,
+        "nota_keluar": 334,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Oktober",
+        "omset": 78557000,
+        "nota_masuk": 400,
+        "nota_keluar": 398,
+        "nota_cancel": 0
+      },
+      {
+        "month": "November",
+        "omset": 75056900,
+        "nota_masuk": 396,
+        "nota_keluar": 369,
+        "nota_cancel": 0
+      },
+      {
+        "month": "Desember",
+        "omset": 75724000,
+        "nota_masuk": 332,
+        "nota_keluar": 328,
+        "nota_cancel": 0
+      }
+    ],
+    "2026": [
+      {
+        "month": "Januari",
+        "omset": 84778000,
+        "nota_masuk": 426,
+        "nota_keluar": 397,
+        "nota_cancel": 45
+      },
+      {
+        "month": "Februari",
+        "omset": 80931000,
+        "nota_masuk": 360,
+        "nota_keluar": 394,
+        "nota_cancel": 54
+      },
+      {
+        "month": "Maret",
+        "omset": 81120000,
+        "nota_masuk": 391,
+        "nota_keluar": 366,
+        "nota_cancel": 42
+      },
+      {
+        "month": "April",
+        "omset": 75156000,
+        "nota_masuk": 429,
+        "nota_keluar": 403,
+        "nota_cancel": 60
+      },
+      {
+        "month": "Mei",
+        "omset": 86019700,
+        "nota_masuk": 379,
+        "nota_keluar": 387,
+        "nota_cancel": 45
+      },
+      {
+        "month": "Juni",
+        "omset": 86583500,
+        "nota_masuk": 351,
+        "nota_keluar": 379,
+        "nota_cancel": 58
+      },
+      {
+        "month": "Juli",
+        "omset": 95799000,
+        "nota_masuk": 344,
+        "nota_keluar": 335,
+        "nota_cancel": 21
+      },
+      {
+        "month": "Agustus",
+        "omset": 79447500,
+        "nota_masuk": 306,
+        "nota_keluar": 286,
+        "nota_cancel": 12
+      },
+      {
+        "month": "September",
+        "omset": 81919000,
+        "nota_masuk": 340,
+        "nota_keluar": 316,
+        "nota_cancel": 34
+      },
+      {
+        "month": "Oktober",
+        "omset": 91888500,
+        "nota_masuk": 331,
+        "nota_keluar": 355,
+        "nota_cancel": 43
+      },
+      {
+        "month": "November",
+        "omset": 88001300,
+        "nota_masuk": 301,
+        "nota_keluar": 293,
+        "nota_cancel": 25
+      },
+      {
+        "month": "Desember",
+        "omset": 45762000,
+        "nota_masuk": 229,
+        "nota_keluar": 209,
+        "nota_cancel": 24
+      }
+    ]
+  },
+  "project_division": {
+    "description": "Pencatatan performa project Divisi CCTV: tanggal, bulan, nama project, total nilai project, serta omset jasa yang didapatkan.",
+    "division_name": "Divisi CCTV",
+    "kpi": {
+      "total_projects": 57,
+      "total_nilai_project": 231226500,
+      "total_omset_jasa": 66636500,
+      "total_contract_value": 231226500,
+      "total_tech_omset": 66636500,
+      "pct_tech_omset_contribution": 7.2,
+      "pct_store_omset_contribution": 6.8,
+      "total_techs_annual_omset": 928000000,
+      "annual_store_omset": 977405500,
+      "monthly_breakdown": {
+        "Juni": {
+          "count": 9,
+          "total_nilai_project": 14430000,
+          "omset_jasa": 4425000
+        },
+        "Juli": {
+          "count": 14,
+          "total_nilai_project": 62614000,
+          "omset_jasa": 16119000
+        },
+        "Agustus": {
+          "count": 1,
+          "total_nilai_project": 4250000,
+          "omset_jasa": 3600000
+        },
+        "September": {
+          "count": 3,
+          "total_nilai_project": 56775500,
+          "omset_jasa": 13085000
+        },
+        "Oktober": {
+          "count": 8,
+          "total_nilai_project": 59148000,
+          "omset_jasa": 17730000
+        },
+        "November": {
+          "count": 15,
+          "total_nilai_project": 27389000,
+          "omset_jasa": 9000000
+        },
+        "Desember": {
+          "count": 7,
+          "total_nilai_project": 6620000,
+          "omset_jasa": 2677500
+        }
+      },
+      "monthly_category_breakdown": {
+        "Juni": {
+          "PC & LAPTOP": {
+            "count": 3,
+            "total_nilai_project": 800000,
+            "omset_jasa": 800000,
+            "rasio_jasa": 100.0
+          },
+          "CCTV & JARINGAN": {
+            "count": 6,
+            "total_nilai_project": 13630000,
+            "omset_jasa": 3625000,
+            "rasio_jasa": 26.6
+          }
+        },
+        "Juli": {
+          "PC & LAPTOP": {
+            "count": 5,
+            "total_nilai_project": 16410000,
+            "omset_jasa": 3800000,
+            "rasio_jasa": 23.2
+          },
+          "CCTV & JARINGAN": {
+            "count": 9,
+            "total_nilai_project": 46204000,
+            "omset_jasa": 12319000,
+            "rasio_jasa": 26.7
+          }
+        },
+        "Agustus": {
+          "PC & LAPTOP": {
+            "count": 1,
+            "total_nilai_project": 4250000,
+            "omset_jasa": 3600000,
+            "rasio_jasa": 84.7
+          },
+          "CCTV & JARINGAN": {
+            "count": 0,
+            "total_nilai_project": 0,
+            "omset_jasa": 0,
+            "rasio_jasa": 0.0
+          }
+        },
+        "September": {
+          "PC & LAPTOP": {
+            "count": 1,
+            "total_nilai_project": 2700000,
+            "omset_jasa": 2700000,
+            "rasio_jasa": 100.0
+          },
+          "CCTV & JARINGAN": {
+            "count": 2,
+            "total_nilai_project": 54075500,
+            "omset_jasa": 10385000,
+            "rasio_jasa": 19.2
+          }
+        },
+        "Oktober": {
+          "PC & LAPTOP": {
+            "count": 0,
+            "total_nilai_project": 0,
+            "omset_jasa": 0,
+            "rasio_jasa": 0.0
+          },
+          "CCTV & JARINGAN": {
+            "count": 8,
+            "total_nilai_project": 59148000,
+            "omset_jasa": 17730000,
+            "rasio_jasa": 30.0
+          }
+        },
+        "November": {
+          "PC & LAPTOP": {
+            "count": 5,
+            "total_nilai_project": 17179000,
+            "omset_jasa": 4825000,
+            "rasio_jasa": 28.1
+          },
+          "CCTV & JARINGAN": {
+            "count": 10,
+            "total_nilai_project": 10210000,
+            "omset_jasa": 4175000,
+            "rasio_jasa": 40.9
+          }
+        },
+        "Desember": {
+          "PC & LAPTOP": {
+            "count": 2,
+            "total_nilai_project": 1425000,
+            "omset_jasa": 1325000,
+            "rasio_jasa": 93.0
+          },
+          "CCTV & JARINGAN": {
+            "count": 5,
+            "total_nilai_project": 5195000,
+            "omset_jasa": 1352500,
+            "rasio_jasa": 26.0
+          }
+        }
+      },
+      "category_totals": {
+        "PC & LAPTOP": {
+          "count": 17,
+          "total_nilai_project": 42764000,
+          "omset_jasa": 17050000,
+          "rasio_jasa": 39.9
+        },
+        "CCTV & JARINGAN": {
+          "count": 40,
+          "total_nilai_project": 188462500,
+          "omset_jasa": 49586500,
+          "rasio_jasa": 26.3
+        }
+      },
+      "allowed_project_names": [
+        "PC & LAPTOP",
+        "CCTV & JARINGAN"
+      ]
+    },
+    "projects": [
+      {
+        "id": "CCTV-01",
+        "tanggal": "2026-06-04",
+        "bulan": "Juni",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 125000,
+        "omset_jasa": 125000
+      },
+      {
+        "id": "CCTV-02",
+        "tanggal": "2026-06-06",
+        "bulan": "Juni",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 200000,
+        "omset_jasa": 200000
+      },
+      {
+        "id": "CCTV-03",
+        "tanggal": "2026-06-19",
+        "bulan": "Juni",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 300000,
+        "omset_jasa": 300000
+      },
+      {
+        "id": "CCTV-04",
+        "tanggal": "2026-06-19",
+        "bulan": "Juni",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 300000,
+        "omset_jasa": 300000
+      },
+      {
+        "id": "CCTV-05",
+        "tanggal": "2026-06-19",
+        "bulan": "Juni",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 8910000,
+        "omset_jasa": 2450000
+      },
+      {
+        "id": "CCTV-06",
+        "tanggal": "2026-06-23",
+        "bulan": "Juni",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 960000,
+        "omset_jasa": 175000
+      },
+      {
+        "id": "CCTV-07",
+        "tanggal": "2026-06-23",
+        "bulan": "Juni",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1950000,
+        "omset_jasa": 375000
+      },
+      {
+        "id": "CCTV-08",
+        "tanggal": "2026-06-19",
+        "bulan": "Juni",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 200000,
+        "omset_jasa": 200000
+      },
+      {
+        "id": "CCTV-09",
+        "tanggal": "2026-06-23",
+        "bulan": "Juni",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1485000,
+        "omset_jasa": 300000
+      },
+      {
+        "id": "CCTV-10",
+        "tanggal": "2026-07-01",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1095000,
+        "omset_jasa": 437000
+      },
+      {
+        "id": "CCTV-11",
+        "tanggal": "2026-07-08",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 7181000,
+        "omset_jasa": 1750000
+      },
+      {
+        "id": "CCTV-12",
+        "tanggal": "2026-07-03",
+        "bulan": "Juli",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 5500000,
+        "omset_jasa": 50000
+      },
+      {
+        "id": "CCTV-13",
+        "tanggal": "2026-07-13",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 6717000,
+        "omset_jasa": 1840000
+      },
+      {
+        "id": "CCTV-14",
+        "tanggal": "2026-07-01",
+        "bulan": "Juli",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 0,
+        "omset_jasa": 100000
+      },
+      {
+        "id": "CCTV-15",
+        "tanggal": "2026-07-01",
+        "bulan": "Juli",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 3300000,
+        "omset_jasa": 3300000
+      },
+      {
+        "id": "CCTV-16",
+        "tanggal": "2026-07-03",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 960000,
+        "omset_jasa": 100000
+      },
+      {
+        "id": "CCTV-17",
+        "tanggal": "2026-07-06",
+        "bulan": "Juli",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 4000000,
+        "omset_jasa": 150000
+      },
+      {
+        "id": "CCTV-18",
+        "tanggal": "2026-07-06",
+        "bulan": "Juli",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 3610000,
+        "omset_jasa": 200000
+      },
+      {
+        "id": "CCTV-19",
+        "tanggal": "2026-07-15",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 801000,
+        "omset_jasa": 400000
+      },
+      {
+        "id": "CCTV-20",
+        "tanggal": "2026-07-23",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 8840000,
+        "omset_jasa": 3072000
+      },
+      {
+        "id": "CCTV-21",
+        "tanggal": "2026-07-29",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 18140000,
+        "omset_jasa": 4140000
+      },
+      {
+        "id": "CCTV-22",
+        "tanggal": "2026-07-30",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1255000,
+        "omset_jasa": 375000
+      },
+      {
+        "id": "CCTV-23",
+        "tanggal": "2026-07-30",
+        "bulan": "Juli",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1215000,
+        "omset_jasa": 205000
+      },
+      {
+        "id": "CCTV-24",
+        "tanggal": "2026-08-01",
+        "bulan": "Agustus",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 4250000,
+        "omset_jasa": 3600000
+      },
+      {
+        "id": "CCTV-25",
+        "tanggal": "2026-09-01",
+        "bulan": "September",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 2700000,
+        "omset_jasa": 2700000
+      },
+      {
+        "id": "CCTV-26",
+        "tanggal": "2026-09-23",
+        "bulan": "September",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 275000,
+        "omset_jasa": 275000
+      },
+      {
+        "id": "CCTV-27",
+        "tanggal": "2026-09-22",
+        "bulan": "September",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 53800500,
+        "omset_jasa": 10110000
+      },
+      {
+        "id": "CCTV-28",
+        "tanggal": "2026-10-07",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 2225000,
+        "omset_jasa": 550000
+      },
+      {
+        "id": "CCTV-29",
+        "tanggal": "2026-10-10",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 15400000,
+        "omset_jasa": 3353000
+      },
+      {
+        "id": "CCTV-30",
+        "tanggal": "2026-10-13",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 28800000,
+        "omset_jasa": 5162000
+      },
+      {
+        "id": "CCTV-31",
+        "tanggal": "2026-10-13",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 785000,
+        "omset_jasa": 435000
+      },
+      {
+        "id": "CCTV-32",
+        "tanggal": "2026-10-16",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 3500000,
+        "omset_jasa": 1030000
+      },
+      {
+        "id": "CCTV-33",
+        "tanggal": "2026-10-20",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 4250000,
+        "omset_jasa": 300000
+      },
+      {
+        "id": "CCTV-34",
+        "tanggal": "2026-10-20",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 0,
+        "omset_jasa": 6400000
+      },
+      {
+        "id": "CCTV-35",
+        "tanggal": "2026-10-22",
+        "bulan": "Oktober",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 4188000,
+        "omset_jasa": 500000
+      },
+      {
+        "id": "CCTV-36",
+        "tanggal": "2026-11-03",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 905000,
+        "omset_jasa": 125000
+      },
+      {
+        "id": "CCTV-37",
+        "tanggal": "2026-11-06",
+        "bulan": "November",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 875000,
+        "omset_jasa": 875000
+      },
+      {
+        "id": "CCTV-38",
+        "tanggal": "2026-11-06",
+        "bulan": "November",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 1800000,
+        "omset_jasa": 1800000
+      },
+      {
+        "id": "CCTV-39",
+        "tanggal": "2026-11-06",
+        "bulan": "November",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 1750000,
+        "omset_jasa": 1750000
+      },
+      {
+        "id": "CCTV-40",
+        "tanggal": "2026-11-30",
+        "bulan": "November",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 12554000,
+        "omset_jasa": 150000
+      },
+      {
+        "id": "CCTV-41",
+        "tanggal": "2026-11-16",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1130000,
+        "omset_jasa": 530000
+      },
+      {
+        "id": "CCTV-42",
+        "tanggal": "2026-11-16",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 600000,
+        "omset_jasa": 300000
+      },
+      {
+        "id": "CCTV-43",
+        "tanggal": "2026-11-16",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 650000,
+        "omset_jasa": 50000
+      },
+      {
+        "id": "CCTV-44",
+        "tanggal": "2026-11-17",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 150000,
+        "omset_jasa": 150000
+      },
+      {
+        "id": "CCTV-45",
+        "tanggal": "2026-11-23",
+        "bulan": "November",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 200000,
+        "omset_jasa": 250000
+      },
+      {
+        "id": "CCTV-46",
+        "tanggal": "2026-11-24",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 200000,
+        "omset_jasa": 150000
+      },
+      {
+        "id": "CCTV-47",
+        "tanggal": "2026-11-23",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1500000,
+        "omset_jasa": 170000
+      },
+      {
+        "id": "CCTV-48",
+        "tanggal": "2026-11-25",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 3500000,
+        "omset_jasa": 700000
+      },
+      {
+        "id": "CCTV-49",
+        "tanggal": "2026-11-30",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1575000,
+        "omset_jasa": 500000
+      },
+      {
+        "id": "CCTV-50",
+        "tanggal": "2026-11-30",
+        "bulan": "November",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 0,
+        "omset_jasa": 1500000
+      },
+      {
+        "id": "CCTV-51",
+        "tanggal": "2026-12-01",
+        "bulan": "Desember",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 1175000,
+        "omset_jasa": 1175000
+      },
+      {
+        "id": "CCTV-52",
+        "tanggal": "2026-11-24",
+        "bulan": "Desember",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 2535000,
+        "omset_jasa": 435000
+      },
+      {
+        "id": "CCTV-53",
+        "tanggal": "2026-11-23",
+        "bulan": "Desember",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 525000,
+        "omset_jasa": 230000
+      },
+      {
+        "id": "CCTV-54",
+        "tanggal": "2026-12-02",
+        "bulan": "Desember",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 800000,
+        "omset_jasa": 345000
+      },
+      {
+        "id": "CCTV-55",
+        "tanggal": "2026-12-03",
+        "bulan": "Desember",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 250000,
+        "omset_jasa": 150000
+      },
+      {
+        "id": "CCTV-56",
+        "tanggal": "2026-12-15",
+        "bulan": "Desember",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 175000,
+        "omset_jasa": 142500
+      },
+      {
+        "id": "CCTV-57",
+        "tanggal": "2026-12-10",
+        "bulan": "Desember",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 1160000,
+        "omset_jasa": 200000
+      }
+    ]
+  },
+  "technicians": [
+    {
+      "avg_days": 1.8,
+      "id": "T01",
+      "name": "Budi Santoso",
+      "nota_cancel": 14,
+      "nota_keluar": 418,
+      "nota_masuk": 435,
+      "omset_jasa": 186500000,
+      "rating": 4.9,
+      "specialty": "Laptop & Motherboard Chipset",
+      "status": "Aktif",
+      "tier": "Senior Tech"
+    },
+    {
+      "avg_days": 1.5,
+      "id": "T02",
+      "name": "Agus Setiawan",
+      "nota_cancel": 12,
+      "nota_keluar": 382,
+      "nota_masuk": 398,
+      "omset_jasa": 164200000,
+      "rating": 4.8,
+      "specialty": "PC Rakitan Gaming & Server",
+      "status": "Aktif",
+      "tier": "Senior Tech"
+    },
+    {
+      "avg_days": 1.9,
+      "id": "T03",
+      "name": "Rian Hidayat",
+      "nota_cancel": 13,
+      "nota_keluar": 344,
+      "nota_masuk": 360,
+      "omset_jasa": 128900000,
+      "rating": 4.7,
+      "specialty": "Printer L-Series & Laserjet",
+      "status": "Aktif",
+      "tier": "Hardware Tech"
+    },
+    {
+      "avg_days": 2.1,
+      "id": "T04",
+      "name": "Doni Prasetyo",
+      "nota_cancel": 6,
+      "nota_keluar": 312,
+      "nota_masuk": 320,
+      "omset_jasa": 178500000,
+      "rating": 4.9,
+      "specialty": "CCTV System & IP Camera",
+      "status": "Aktif",
+      "tier": "Field Lead"
+    },
+    {
+      "avg_days": 1.7,
+      "id": "T05",
+      "name": "Fajar Nugraha",
+      "nota_cancel": 5,
+      "nota_keluar": 302,
+      "nota_masuk": 310,
+      "omset_jasa": 169000000,
+      "rating": 4.9,
+      "specialty": "Jaringan Mikrotik & WiFi Fiber",
+      "status": "Aktif",
+      "tier": "Network Lead"
+    },
+    {
+      "avg_days": 2.4,
+      "id": "T06",
+      "name": "Eko Wahyudi",
+      "nota_cancel": 16,
+      "nota_keluar": 277,
+      "nota_masuk": 297,
+      "omset_jasa": 100900000,
+      "rating": 4.6,
+      "specialty": "Monitor, UPS & General Hardware",
+      "status": "Aktif",
+      "tier": "Junior Tech"
+    }
+  ]
+}

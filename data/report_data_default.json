@@ -1,0 +1,976 @@
+{
+  "annual_summaries": {
+    "2021": {
+      "year": 2021,
+      "total_nota_masuk": 962,
+      "total_nota_keluar": 862,
+      "total_nota_cancel": 49,
+      "total_omset": 302500000,
+      "completion_rate": 89.6,
+      "cancel_rate": 5.1,
+      "avg_monthly_omset": 25208333
+    },
+    "2022": {
+      "year": 2022,
+      "total_nota_masuk": 1226,
+      "total_nota_keluar": 1123,
+      "total_nota_cancel": 60,
+      "total_omset": 384500000,
+      "completion_rate": 91.6,
+      "cancel_rate": 4.9,
+      "avg_monthly_omset": 32041667,
+      "growth_omset_vs_last_year": 27.1,
+      "growth_nota_vs_last_year": 30.3,
+      "growth_nota_comparisons": {
+        "1": {
+          "percent": 30.3,
+          "diff_nota": 261,
+          "base_year": 2021,
+          "label": "vs 2021 (1 Tahun Lalu)"
+        }
+      },
+      "growth_omset_comparisons": {
+        "1": {
+          "percent": 27.1,
+          "diff_omset": 82000000,
+          "base_year": 2021,
+          "label": "vs 2021 (1 Tahun Lalu)"
+        }
+      }
+    },
+    "2023": {
+      "year": 2023,
+      "total_nota_masuk": 1380,
+      "total_nota_keluar": 1279,
+      "total_nota_cancel": 72,
+      "total_omset": 461500000,
+      "completion_rate": 92.7,
+      "cancel_rate": 5.2,
+      "avg_monthly_omset": 38458333,
+      "growth_omset_vs_last_year": 20.0,
+      "growth_nota_vs_last_year": 13.9,
+      "growth_omset_vs_2_years_ago": 52.6,
+      "growth_nota_vs_2_years_ago": 48.4,
+      "growth_nota_comparisons": {
+        "1": {
+          "percent": 13.9,
+          "diff_nota": 156,
+          "base_year": 2022,
+          "label": "vs 2022 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 48.4,
+          "diff_nota": 417,
+          "base_year": 2021,
+          "label": "vs 2021 (2 Tahun Lalu)"
+        }
+      },
+      "growth_omset_comparisons": {
+        "1": {
+          "percent": 20.0,
+          "diff_omset": 77000000,
+          "base_year": 2022,
+          "label": "vs 2022 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 52.6,
+          "diff_omset": 159000000,
+          "base_year": 2021,
+          "label": "vs 2021 (2 Tahun Lalu)"
+        }
+      }
+    },
+    "2024": {
+      "year": 2024,
+      "total_nota_masuk": 1404,
+      "total_nota_keluar": 1294,
+      "total_nota_cancel": 84,
+      "total_omset": 508100000,
+      "completion_rate": 92.2,
+      "cancel_rate": 6.0,
+      "avg_monthly_omset": 42341667,
+      "growth_omset_vs_last_year": 10.1,
+      "growth_nota_vs_last_year": 1.2,
+      "growth_omset_vs_2_years_ago": 32.1,
+      "growth_nota_vs_2_years_ago": 15.2,
+      "growth_nota_comparisons": {
+        "1": {
+          "percent": 1.2,
+          "diff_nota": 15,
+          "base_year": 2023,
+          "label": "vs 2023 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 15.2,
+          "diff_nota": 171,
+          "base_year": 2022,
+          "label": "vs 2022 (2 Tahun Lalu)"
+        },
+        "3": {
+          "percent": 50.1,
+          "diff_nota": 432,
+          "base_year": 2021,
+          "label": "vs 2021 (3 Tahun Lalu)"
+        }
+      },
+      "growth_omset_comparisons": {
+        "1": {
+          "percent": 10.1,
+          "diff_omset": 46600000,
+          "base_year": 2023,
+          "label": "vs 2023 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 32.1,
+          "diff_omset": 123600000,
+          "base_year": 2022,
+          "label": "vs 2022 (2 Tahun Lalu)"
+        },
+        "3": {
+          "percent": 68.0,
+          "diff_omset": 205600000,
+          "base_year": 2021,
+          "label": "vs 2021 (3 Tahun Lalu)"
+        }
+      }
+    },
+    "2025": {
+      "year": 2025,
+      "total_nota_masuk": 1738,
+      "total_nota_keluar": 1618,
+      "total_nota_cancel": 85,
+      "total_omset": 653200000,
+      "completion_rate": 93.1,
+      "cancel_rate": 4.9,
+      "avg_monthly_omset": 54433333,
+      "growth_omset_vs_last_year": 28.6,
+      "growth_nota_vs_last_year": 25.0,
+      "growth_omset_vs_2_years_ago": 41.5,
+      "growth_nota_vs_2_years_ago": 26.5,
+      "growth_nota_comparisons": {
+        "1": {
+          "percent": 25.0,
+          "diff_nota": 324,
+          "base_year": 2024,
+          "label": "vs 2024 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 26.5,
+          "diff_nota": 339,
+          "base_year": 2023,
+          "label": "vs 2023 (2 Tahun Lalu)"
+        },
+        "3": {
+          "percent": 44.1,
+          "diff_nota": 495,
+          "base_year": 2022,
+          "label": "vs 2022 (3 Tahun Lalu)"
+        },
+        "4": {
+          "percent": 87.7,
+          "diff_nota": 756,
+          "base_year": 2021,
+          "label": "vs 2021 (4 Tahun Lalu)"
+        }
+      },
+      "growth_omset_comparisons": {
+        "1": {
+          "percent": 28.6,
+          "diff_omset": 145100000,
+          "base_year": 2024,
+          "label": "vs 2024 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 41.5,
+          "diff_omset": 191700000,
+          "base_year": 2023,
+          "label": "vs 2023 (2 Tahun Lalu)"
+        },
+        "3": {
+          "percent": 69.9,
+          "diff_omset": 268700000,
+          "base_year": 2022,
+          "label": "vs 2022 (3 Tahun Lalu)"
+        },
+        "4": {
+          "percent": 115.9,
+          "diff_omset": 350700000,
+          "base_year": 2021,
+          "label": "vs 2021 (4 Tahun Lalu)"
+        }
+      }
+    },
+    "2026": {
+      "year": 2026,
+      "total_nota_masuk": 2120,
+      "total_nota_keluar": 2005,
+      "total_nota_cancel": 76,
+      "total_omset": 848000000,
+      "completion_rate": 94.6,
+      "cancel_rate": 3.6,
+      "avg_monthly_omset": 70666667,
+      "growth_omset_vs_last_year": 29.8,
+      "growth_nota_vs_last_year": 23.9,
+      "growth_omset_vs_2_years_ago": 66.9,
+      "growth_nota_vs_2_years_ago": 54.9,
+      "growth_nota_comparisons": {
+        "1": {
+          "percent": 23.9,
+          "diff_nota": 387,
+          "base_year": 2025,
+          "label": "vs 2025 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 54.9,
+          "diff_nota": 711,
+          "base_year": 2024,
+          "label": "vs 2024 (2 Tahun Lalu)"
+        },
+        "3": {
+          "percent": 56.8,
+          "diff_nota": 726,
+          "base_year": 2023,
+          "label": "vs 2023 (3 Tahun Lalu)"
+        },
+        "4": {
+          "percent": 78.5,
+          "diff_nota": 882,
+          "base_year": 2022,
+          "label": "vs 2022 (4 Tahun Lalu)"
+        },
+        "5": {
+          "percent": 132.6,
+          "diff_nota": 1143,
+          "base_year": 2021,
+          "label": "vs 2021 (5 Tahun Lalu)"
+        }
+      },
+      "growth_omset_comparisons": {
+        "1": {
+          "percent": 29.8,
+          "diff_omset": 194800000,
+          "base_year": 2025,
+          "label": "vs 2025 (1 Tahun Lalu)"
+        },
+        "2": {
+          "percent": 66.9,
+          "diff_omset": 339900000,
+          "base_year": 2024,
+          "label": "vs 2024 (2 Tahun Lalu)"
+        },
+        "3": {
+          "percent": 83.7,
+          "diff_omset": 386500000,
+          "base_year": 2023,
+          "label": "vs 2023 (3 Tahun Lalu)"
+        },
+        "4": {
+          "percent": 120.5,
+          "diff_omset": 463500000,
+          "base_year": 2022,
+          "label": "vs 2022 (4 Tahun Lalu)"
+        },
+        "5": {
+          "percent": 180.3,
+          "diff_omset": 545500000,
+          "base_year": 2021,
+          "label": "vs 2021 (5 Tahun Lalu)"
+        }
+      }
+    }
+  },
+  "available_years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022,
+    2021
+  ],
+  "company": {
+    "address": "Jl. Rajawali Raya No. 37A, Condongcatur, Depok, Sleman, D.I. Yogyakarta 55582",
+    "branch": "Cabang Rajawali (Headquarter)",
+    "last_updated": "2026-10-13",
+    "logo_url": "/static/images/starcomp_logo.png",
+    "name": "STARCOMP INDONESIA",
+    "phone": "0812-2828-5656 / (0274) 888-xxx",
+    "report_title": "Laporan Performa Teknisi & Kinerja Tahunan",
+    "tagline": "Pusat Solusi Servis Komputer, Laptop, CCTV & Infrastruktur IT Terlengkap",
+    "website": "https://starcompjogja.com"
+  },
+  "current_year": 2026,
+  "monthly_data": {
+    "2024": [
+      {
+        "month": "Januari",
+        "nota_cancel": 7,
+        "nota_keluar": 89,
+        "nota_masuk": 98,
+        "omset": 34500000
+      },
+      {
+        "month": "Februari",
+        "nota_cancel": 6,
+        "nota_keluar": 84,
+        "nota_masuk": 92,
+        "omset": 32800000
+      },
+      {
+        "month": "Maret",
+        "nota_cancel": 8,
+        "nota_keluar": 101,
+        "nota_masuk": 110,
+        "omset": 39200000
+      },
+      {
+        "month": "April",
+        "nota_cancel": 6,
+        "nota_keluar": 95,
+        "nota_masuk": 104,
+        "omset": 37100000
+      },
+      {
+        "month": "Mei",
+        "nota_cancel": 7,
+        "nota_keluar": 106,
+        "nota_masuk": 115,
+        "omset": 41500000
+      },
+      {
+        "month": "Juni",
+        "nota_cancel": 8,
+        "nota_keluar": 112,
+        "nota_masuk": 122,
+        "omset": 44300000
+      },
+      {
+        "month": "Juli",
+        "nota_cancel": 7,
+        "nota_keluar": 119,
+        "nota_masuk": 128,
+        "omset": 46800000
+      },
+      {
+        "month": "Agustus",
+        "nota_cancel": 6,
+        "nota_keluar": 111,
+        "nota_masuk": 120,
+        "omset": 43500000
+      },
+      {
+        "month": "September",
+        "nota_cancel": 8,
+        "nota_keluar": 108,
+        "nota_masuk": 118,
+        "omset": 42900000
+      },
+      {
+        "month": "Oktober",
+        "nota_cancel": 7,
+        "nota_keluar": 116,
+        "nota_masuk": 125,
+        "omset": 45400000
+      },
+      {
+        "month": "November",
+        "nota_cancel": 6,
+        "nota_keluar": 121,
+        "nota_masuk": 130,
+        "omset": 47800000
+      },
+      {
+        "month": "Desember",
+        "nota_cancel": 8,
+        "nota_keluar": 132,
+        "nota_masuk": 142,
+        "omset": 52300000
+      }
+    ],
+    "2025": [
+      {
+        "month": "Januari",
+        "nota_cancel": 7,
+        "nota_keluar": 116,
+        "nota_masuk": 125,
+        "omset": 45600000
+      },
+      {
+        "month": "Februari",
+        "nota_cancel": 6,
+        "nota_keluar": 109,
+        "nota_masuk": 118,
+        "omset": 43200000
+      },
+      {
+        "month": "Maret",
+        "nota_cancel": 8,
+        "nota_keluar": 126,
+        "nota_masuk": 136,
+        "omset": 50100000
+      },
+      {
+        "month": "April",
+        "nota_cancel": 7,
+        "nota_keluar": 120,
+        "nota_masuk": 130,
+        "omset": 48300000
+      },
+      {
+        "month": "Mei",
+        "nota_cancel": 8,
+        "nota_keluar": 135,
+        "nota_masuk": 145,
+        "omset": 54200000
+      },
+      {
+        "month": "Juni",
+        "nota_cancel": 7,
+        "nota_keluar": 140,
+        "nota_masuk": 150,
+        "omset": 56900000
+      },
+      {
+        "month": "Juli",
+        "nota_cancel": 8,
+        "nota_keluar": 147,
+        "nota_masuk": 158,
+        "omset": 59800000
+      },
+      {
+        "month": "Agustus",
+        "nota_cancel": 7,
+        "nota_keluar": 138,
+        "nota_masuk": 148,
+        "omset": 55400000
+      },
+      {
+        "month": "September",
+        "nota_cancel": 6,
+        "nota_keluar": 134,
+        "nota_masuk": 144,
+        "omset": 54100000
+      },
+      {
+        "month": "Oktober",
+        "nota_cancel": 7,
+        "nota_keluar": 142,
+        "nota_masuk": 152,
+        "omset": 57600000
+      },
+      {
+        "month": "November",
+        "nota_cancel": 6,
+        "nota_keluar": 150,
+        "nota_masuk": 160,
+        "omset": 61200000
+      },
+      {
+        "month": "Desember",
+        "nota_cancel": 8,
+        "nota_keluar": 161,
+        "nota_masuk": 172,
+        "omset": 66800000
+      }
+    ],
+    "2026": [
+      {
+        "month": "Januari",
+        "nota_cancel": 6,
+        "nota_keluar": 146,
+        "nota_masuk": 155,
+        "omset": 59500000
+      },
+      {
+        "month": "Februari",
+        "nota_cancel": 5,
+        "nota_keluar": 139,
+        "nota_masuk": 148,
+        "omset": 57100000
+      },
+      {
+        "month": "Maret",
+        "nota_cancel": 7,
+        "nota_keluar": 158,
+        "nota_masuk": 168,
+        "omset": 65300000
+      },
+      {
+        "month": "April",
+        "nota_cancel": 6,
+        "nota_keluar": 153,
+        "nota_masuk": 162,
+        "omset": 63400000
+      },
+      {
+        "month": "Mei",
+        "nota_cancel": 7,
+        "nota_keluar": 166,
+        "nota_masuk": 176,
+        "omset": 69800000
+      },
+      {
+        "month": "Juni",
+        "nota_cancel": 6,
+        "nota_keluar": 174,
+        "nota_masuk": 184,
+        "omset": 73200000
+      },
+      {
+        "month": "Juli",
+        "nota_cancel": 7,
+        "nota_keluar": 182,
+        "nota_masuk": 192,
+        "omset": 77100000
+      },
+      {
+        "month": "Agustus",
+        "nota_cancel": 6,
+        "nota_keluar": 171,
+        "nota_masuk": 180,
+        "omset": 72400000
+      },
+      {
+        "month": "September",
+        "nota_cancel": 5,
+        "nota_keluar": 166,
+        "nota_masuk": 175,
+        "omset": 70900000
+      },
+      {
+        "month": "Oktober",
+        "nota_cancel": 6,
+        "nota_keluar": 175,
+        "nota_masuk": 185,
+        "omset": 75200000
+      },
+      {
+        "month": "November",
+        "nota_cancel": 7,
+        "nota_keluar": 180,
+        "nota_masuk": 190,
+        "omset": 78600000
+      },
+      {
+        "month": "Desember",
+        "nota_cancel": 8,
+        "nota_keluar": 195,
+        "nota_masuk": 205,
+        "omset": 85500000
+      }
+    ],
+    "2021": [
+      {
+        "month": "Januari",
+        "nota_masuk": 72,
+        "nota_keluar": 64,
+        "nota_cancel": 4,
+        "omset": 22500000
+      },
+      {
+        "month": "Februari",
+        "nota_masuk": 68,
+        "nota_keluar": 61,
+        "nota_cancel": 3,
+        "omset": 22000000
+      },
+      {
+        "month": "Maret",
+        "nota_masuk": 75,
+        "nota_keluar": 67,
+        "nota_cancel": 4,
+        "omset": 23800000
+      },
+      {
+        "month": "April",
+        "nota_masuk": 74,
+        "nota_keluar": 66,
+        "nota_cancel": 3,
+        "omset": 23200000
+      },
+      {
+        "month": "Mei",
+        "nota_masuk": 78,
+        "nota_keluar": 70,
+        "nota_cancel": 4,
+        "omset": 24500000
+      },
+      {
+        "month": "Juni",
+        "nota_masuk": 80,
+        "nota_keluar": 72,
+        "nota_cancel": 4,
+        "omset": 25200000
+      },
+      {
+        "month": "Juli",
+        "nota_masuk": 82,
+        "nota_keluar": 73,
+        "nota_cancel": 5,
+        "omset": 25800000
+      },
+      {
+        "month": "Agustus",
+        "nota_masuk": 83,
+        "nota_keluar": 75,
+        "nota_cancel": 4,
+        "omset": 26100000
+      },
+      {
+        "month": "September",
+        "nota_masuk": 85,
+        "nota_keluar": 76,
+        "nota_cancel": 4,
+        "omset": 26500000
+      },
+      {
+        "month": "Oktober",
+        "nota_masuk": 87,
+        "nota_keluar": 78,
+        "nota_cancel": 4,
+        "omset": 27200000
+      },
+      {
+        "month": "November",
+        "nota_masuk": 88,
+        "nota_keluar": 79,
+        "nota_cancel": 5,
+        "omset": 27600000
+      },
+      {
+        "month": "Desember",
+        "nota_masuk": 90,
+        "nota_keluar": 81,
+        "nota_cancel": 5,
+        "omset": 28100000
+      }
+    ],
+    "2022": [
+      {
+        "month": "Januari",
+        "nota_masuk": 91,
+        "nota_keluar": 83,
+        "nota_cancel": 4,
+        "omset": 28500000
+      },
+      {
+        "month": "Februari",
+        "nota_masuk": 89,
+        "nota_keluar": 81,
+        "nota_cancel": 4,
+        "omset": 28200000
+      },
+      {
+        "month": "Maret",
+        "nota_masuk": 96,
+        "nota_keluar": 88,
+        "nota_cancel": 5,
+        "omset": 30100000
+      },
+      {
+        "month": "April",
+        "nota_masuk": 95,
+        "nota_keluar": 87,
+        "nota_cancel": 4,
+        "omset": 29800000
+      },
+      {
+        "month": "Mei",
+        "nota_masuk": 100,
+        "nota_keluar": 92,
+        "nota_cancel": 5,
+        "omset": 31400000
+      },
+      {
+        "month": "Juni",
+        "nota_masuk": 104,
+        "nota_keluar": 95,
+        "nota_cancel": 5,
+        "omset": 32500000
+      },
+      {
+        "month": "Juli",
+        "nota_masuk": 105,
+        "nota_keluar": 96,
+        "nota_cancel": 6,
+        "omset": 32800000
+      },
+      {
+        "month": "Agustus",
+        "nota_masuk": 106,
+        "nota_keluar": 97,
+        "nota_cancel": 5,
+        "omset": 33200000
+      },
+      {
+        "month": "September",
+        "nota_masuk": 107,
+        "nota_keluar": 98,
+        "nota_cancel": 5,
+        "omset": 33600000
+      },
+      {
+        "month": "Oktober",
+        "nota_masuk": 109,
+        "nota_keluar": 100,
+        "nota_cancel": 5,
+        "omset": 34200000
+      },
+      {
+        "month": "November",
+        "nota_masuk": 111,
+        "nota_keluar": 102,
+        "nota_cancel": 6,
+        "omset": 34800000
+      },
+      {
+        "month": "Desember",
+        "nota_masuk": 113,
+        "nota_keluar": 104,
+        "nota_cancel": 6,
+        "omset": 35400000
+      }
+    ],
+    "2023": [
+      {
+        "month": "Januari",
+        "nota_masuk": 104,
+        "nota_keluar": 96,
+        "nota_cancel": 5,
+        "omset": 34500000
+      },
+      {
+        "month": "Februari",
+        "nota_masuk": 102,
+        "nota_keluar": 94,
+        "nota_cancel": 5,
+        "omset": 34200000
+      },
+      {
+        "month": "Maret",
+        "nota_masuk": 108,
+        "nota_keluar": 100,
+        "nota_cancel": 6,
+        "omset": 36000000
+      },
+      {
+        "month": "April",
+        "nota_masuk": 107,
+        "nota_keluar": 99,
+        "nota_cancel": 5,
+        "omset": 35800000
+      },
+      {
+        "month": "Mei",
+        "nota_masuk": 112,
+        "nota_keluar": 104,
+        "nota_cancel": 6,
+        "omset": 37500000
+      },
+      {
+        "month": "Juni",
+        "nota_masuk": 115,
+        "nota_keluar": 107,
+        "nota_cancel": 6,
+        "omset": 38500000
+      },
+      {
+        "month": "Juli",
+        "nota_masuk": 117,
+        "nota_keluar": 109,
+        "nota_cancel": 7,
+        "omset": 39200000
+      },
+      {
+        "month": "Agustus",
+        "nota_masuk": 119,
+        "nota_keluar": 110,
+        "nota_cancel": 6,
+        "omset": 39800000
+      },
+      {
+        "month": "September",
+        "nota_masuk": 121,
+        "nota_keluar": 112,
+        "nota_cancel": 6,
+        "omset": 40500000
+      },
+      {
+        "month": "Oktober",
+        "nota_masuk": 123,
+        "nota_keluar": 114,
+        "nota_cancel": 6,
+        "omset": 41200000
+      },
+      {
+        "month": "November",
+        "nota_masuk": 125,
+        "nota_keluar": 116,
+        "nota_cancel": 7,
+        "omset": 41800000
+      },
+      {
+        "month": "Desember",
+        "nota_masuk": 127,
+        "nota_keluar": 118,
+        "nota_cancel": 7,
+        "omset": 42500000
+      }
+    ]
+  },
+  "project_division": {
+    "division_name": "Divisi CCTV",
+    "description": "Pencatatan performa project Divisi CCTV: tanggal, bulan, nama project, total nilai project, serta omset jasa yang didapatkan.",
+    "projects": [
+      {
+        "id": "CCTV-01",
+        "tanggal": "2026-01-15",
+        "bulan": "Januari",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 45000000,
+        "omset_jasa": 18000000
+      },
+      {
+        "id": "CCTV-02",
+        "tanggal": "2026-02-10",
+        "bulan": "Februari",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 32000000,
+        "omset_jasa": 12500000
+      },
+      {
+        "id": "CCTV-03",
+        "tanggal": "2026-03-22",
+        "bulan": "Maret",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 28000000,
+        "omset_jasa": 11000000
+      },
+      {
+        "id": "CCTV-04",
+        "tanggal": "2026-04-05",
+        "bulan": "April",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 18000000,
+        "omset_jasa": 7000000
+      }
+    ]
+  },
+  "technicians": [
+    {
+      "id": "T01",
+      "name": "Budi Santoso",
+      "specialty": "Laptop & Motherboard Chipset",
+      "tier": "Senior Tech",
+      "nota_masuk": 435,
+      "nota_keluar": 418,
+      "nota_cancel": 14,
+      "omset_jasa": 186500000,
+      "avg_days": 1.8,
+      "rating": 4.9,
+      "status": "Aktif"
+    },
+    {
+      "id": "T02",
+      "name": "Agus Setiawan",
+      "specialty": "PC Rakitan Gaming & Server",
+      "tier": "Senior Tech",
+      "nota_masuk": 398,
+      "nota_keluar": 382,
+      "nota_cancel": 12,
+      "omset_jasa": 164200000,
+      "avg_days": 1.5,
+      "rating": 4.8,
+      "status": "Aktif"
+    },
+    {
+      "id": "T03",
+      "name": "Rian Hidayat",
+      "specialty": "Printer L-Series & Laserjet",
+      "tier": "Hardware Tech",
+      "nota_masuk": 360,
+      "nota_keluar": 344,
+      "nota_cancel": 13,
+      "omset_jasa": 128900000,
+      "avg_days": 1.9,
+      "rating": 4.7,
+      "status": "Aktif"
+    },
+    {
+      "id": "T04",
+      "name": "Doni Prasetyo",
+      "specialty": "CCTV System & IP Camera",
+      "tier": "Field Lead",
+      "nota_masuk": 320,
+      "nota_keluar": 312,
+      "nota_cancel": 6,
+      "omset_jasa": 178500000,
+      "avg_days": 2.1,
+      "rating": 4.9,
+      "status": "Aktif"
+    },
+    {
+      "id": "T05",
+      "name": "Fajar Nugraha",
+      "specialty": "Jaringan Mikrotik & WiFi Fiber",
+      "tier": "Network Lead",
+      "nota_masuk": 310,
+      "nota_keluar": 302,
+      "nota_cancel": 5,
+      "omset_jasa": 169000000,
+      "avg_days": 1.7,
+      "rating": 4.9,
+      "status": "Aktif"
+    },
+    {
+      "id": "T06",
+      "name": "Eko Wahyudi",
+      "specialty": "Monitor, UPS & General Hardware",
+      "tier": "Junior Tech",
+      "nota_masuk": 297,
+      "nota_keluar": 277,
+      "nota_cancel": 16,
+      "omset_jasa": 100900000,
+      "avg_days": 2.4,
+      "rating": 4.6,
+      "status": "Aktif"
+    }
+  ],
+  "cctv_division": {
+    "division_name": "Divisi CCTV",
+    "description": "Pencatatan performa project Divisi CCTV: tanggal, bulan, nama project, total nilai project, serta omset jasa yang didapatkan.",
+    "projects": [
+      {
+        "id": "CCTV-01",
+        "tanggal": "2026-01-15",
+        "bulan": "Januari",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 45000000,
+        "omset_jasa": 18000000
+      },
+      {
+        "id": "CCTV-02",
+        "tanggal": "2026-02-10",
+        "bulan": "Februari",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 32000000,
+        "omset_jasa": 12500000
+      },
+      {
+        "id": "CCTV-03",
+        "tanggal": "2026-03-22",
+        "bulan": "Maret",
+        "nama_project": "CCTV & JARINGAN",
+        "total_nilai_project": 28000000,
+        "omset_jasa": 11000000
+      },
+      {
+        "id": "CCTV-04",
+        "tanggal": "2026-04-05",
+        "bulan": "April",
+        "nama_project": "PC & LAPTOP",
+        "total_nilai_project": 18000000,
+        "omset_jasa": 7000000
+      }
+    ]
+  }
+}
